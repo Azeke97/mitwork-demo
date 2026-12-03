@@ -4,100 +4,106 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>T1 · Классический корпоративный — MITWORK</title>
+<meta name="description" content="MITWORK — казахстанская IT-компания по разработке электронных систем для бизнеса. Евразийский электронный портал закупок, E-Doc, GetContract.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
 <style>
 body{margin:0;background:#fff}
 a{color:#1d4ed8;text-decoration:none}a:hover{color:#1e3a8a}
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px;box-sizing:border-box}
-.ph{background:#e8edf5;border-radius:16px;display:flex;align-items:center;justify-content:center;color:#64748b;font-size:14px}
+.ph{background:#e8edf5;border-radius:16px;display:flex;align-items:center;justify-content:center;color:#64748b;font-size:14px;text-align:center;padding:12px;box-sizing:border-box}
 .ic{width:52px;height:52px;border-radius:12px;background:#e0e9ff;display:flex;align-items:center;justify-content:center}
+.card{border:1px solid #e2e8f0;border-radius:16px;padding:28px;background:#fff}
+.btn{display:inline-block;background:#1d4ed8;color:#fff;padding:14px 24px;border-radius:10px;font-weight:600}
+.btn2{display:inline-block;background:#fff;border:1px solid #cbd5e1;color:#0f172a;padding:13px 22px;border-radius:10px;font-weight:600}
+.eyebrow{color:#1d4ed8;font-weight:600;font-size:14px}
+section[id]{scroll-margin-top:80px}
 </style>
-<style>#dc-root a{text-decoration:none}.demo-bar{position:fixed;right:16px;bottom:16px;z-index:99;display:flex;gap:8px;font:600 13px system-ui,sans-serif}.demo-bar a{background:#111;color:#fff !important;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.2)}</style>
+<style>html{scroll-behavior:smooth}body{overflow-x:hidden}#dc-root a{text-decoration:none}.demo-bar{position:fixed;right:16px;bottom:16px;z-index:99;display:flex;gap:8px;font:600 13px system-ui,sans-serif}.demo-bar a{background:#111;color:#fff !important;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.2)}</style>
 </head>
 <body>
 <div id="dc-root"></div>
 <nav class="demo-bar" aria-label="Демо"><a href="../../index.html">← Все дизайны</a></nav>
-<script type="text/x-template" id="dc-tpl"><div style="font-family:Inter,system-ui,sans-serif;color:#0f172a;background:#fff">
+<script>window.DC_BASE="";window.DC_PAGE="index";</script>
+<script src="../../assets/content.js"></script>
+<script src="../../assets/base.js"></script>
+<script type="text/x-template" id="dc-tpl">
+<div style="font-family:Inter,system-ui,sans-serif;color:#0f172a;background:#fff">
 
+<header style="position:sticky;top:0;z-index:20;background:#fff">
 <div style="background:#f1f5f9;font-size:13px;color:#475569">
 <div class="wrap" style="display:flex;gap:24px;height:40px;align-items:center;flex-wrap:wrap">
-<span>+7 701 034-77-14</span><span>info@mitwork.kz</span><span style="flex:1"></span><span>Техподдержка: support@mitwork.kz</span><span style="font-weight:600;color:#0f172a">РУС</span><span>ҚАЗ</span>
+<a href="{{company.phoneHref}}" style="color:#475569">{{company.phone}}</a><a href="mailto:{{company.email}}" style="color:#475569">{{company.email}}</a><span style="flex:1"></span><a href="mailto:{{support}}" style="color:#475569">Техподдержка: {{support}}</a><span style="font-weight:600;color:#0f172a">РУС</span><span>ҚАЗ</span>
 </div>
 </div>
-<header style="border-bottom:1px solid #e2e8f0">
-<div class="wrap" style="display:flex;align-items:center;gap:32px;height:76px;flex-wrap:wrap">
-<a href="#" style="display:flex;align-items:center;gap:10px;color:#0f172a;font-weight:800;font-size:20px"><span style="width:36px;height:36px;border-radius:8px;background:#ffd525;display:flex;align-items:center;justify-content:center;font-size:13px">MW</span>MITWORK</a>
-<nav style="display:flex;gap:28px;font-size:15px;font-weight:500;flex:1;flex-wrap:wrap">
-<a href="#" style="color:#0f172a">Услуги</a><a href="#" style="color:#0f172a">Порталы ▾</a><a href="#" style="color:#0f172a">Проекты</a><a href="#" style="color:#0f172a">Клиенты</a><a href="#" style="color:#0f172a">Новости</a><a href="#" style="color:#0f172a">Контакты</a><a href="advertisement/" style="color:#0f172a">Реклама</a><a href="#" style="color:#0f172a">Вакансии</a>
+<div class="wrap" style="display:flex;align-items:center;gap:28px;height:76px;flex-wrap:wrap;border-bottom:1px solid #e2e8f0">
+<a href="{{base}}" style="display:flex;align-items:center;gap:10px;color:#0f172a;font-weight:800;font-size:20px"><span style="width:36px;height:36px;border-radius:8px;background:#ffd525;display:flex;align-items:center;justify-content:center;font-size:13px">MW</span>MITWORK</a>
+<nav aria-label="Основное меню" style="display:flex;gap:24px;font-size:15px;font-weight:500;flex:1;flex-wrap:wrap">
+<sc-for list="{{ nav }}" as="n" hint-placeholder-count="8"><a href="{{n.h}}" style="{{n.st}}">{{n.t}}</a></sc-for>
+<a href="{{vacancies}}" target="_blank" rel="noopener" style="color:#0f172a">Вакансии</a>
 </nav>
-<a href="#" style="background:#1d4ed8;color:#fff;padding:12px 22px;border-radius:10px;font-weight:600;font-size:15px">Оставить заявку</a>
+<a href="{{base}}#contacts" class="btn" style="padding:12px 22px;font-size:15px">Оставить заявку</a>
 </div>
 </header>
 
 <section style="background:#f8fafc">
 <div class="wrap" style="display:flex;flex-wrap:wrap;gap:56px;padding-top:80px;padding-bottom:88px;align-items:center">
 <div style="flex:1 1 480px;min-width:0">
-<span style="display:inline-block;background:#e0e9ff;color:#1d4ed8;font-weight:600;font-size:13px;padding:6px 12px;border-radius:999px">IT-компания с 2015 года</span>
-<h1 style="font-size:56px;line-height:1.1;margin:20px 0 0;font-weight:800;letter-spacing:-.02em">Электронные системы для бизнеса и госсектора</h1>
-<p style="font-size:19px;line-height:1.6;color:#475569;margin:20px 0 0;max-width:540px">Разрабатываем порталы закупок и документооборота, которые сокращают трудозатраты и экономят бюджет компаний.</p>
-<div style="display:flex;gap:12px;margin-top:32px;flex-wrap:wrap">
-<a href="#" style="background:#1d4ed8;color:#fff;padding:16px 28px;border-radius:10px;font-weight:600">Обсудить проект</a>
-<a href="#" style="background:#fff;border:1px solid #cbd5e1;color:#0f172a;padding:15px 26px;border-radius:10px;font-weight:600">Наши услуги</a>
-</div>
+<span style="display:inline-block;background:#e0e9ff;color:#1d4ed8;font-weight:600;font-size:13px;padding:6px 12px;border-radius:999px">IT-компания · с {{company.since}} года</span>
+<h1 style="font-size:clamp(34px,7vw,52px);line-height:1.1;margin:20px 0 0;font-weight:800;letter-spacing:-.02em">Электронные системы для бизнеса</h1>
+<p style="font-size:19px;line-height:1.6;color:#475569;margin:20px 0 0;max-width:560px">{{company.desc}}</p>
+<div style="display:flex;gap:12px;margin-top:32px;flex-wrap:wrap"><a href="#contacts" class="btn" style="padding:16px 28px">Стать клиентом</a><a href="#services" class="btn2" style="padding:15px 26px">Наши услуги</a></div>
 <div style="display:flex;gap:32px;margin-top:40px;flex-wrap:wrap">
-<div><div style="font-size:28px;font-weight:800">140+</div><div style="font-size:14px;color:#64748b">клиентов</div></div>
-<div><div style="font-size:28px;font-weight:800">32</div><div style="font-size:14px;color:#64748b">проекта под ключ</div></div>
-<div><div style="font-size:28px;font-weight:800">11 лет</div><div style="font-size:14px;color:#64748b">на рынке</div></div>
+<div><div style="font-size:28px;font-weight:800">3</div><div style="font-size:14px;color:#64748b">собственных портала</div></div>
+<div><div style="font-size:28px;font-weight:800">700</div><div style="font-size:14px;color:#64748b">закупок на ЕЭП в неделю</div></div>
+<div><div style="font-size:28px;font-weight:800">40</div><div style="font-size:14px;color:#64748b">вариантов закупок</div></div>
 </div>
 </div>
 <div style="flex:1 1 480px;min-width:0;position:relative">
-<div class="ph" style="height:440px">[Фото команды / скриншот портала]</div>
+<div class="ph" style="height:440px">Иллюстрация: интерфейсы порталов ЕЭП и E-Doc</div>
 <div style="position:absolute;left:-24px;bottom:32px;background:#fff;border-radius:14px;box-shadow:0 12px 32px rgba(15,23,42,.12);padding:18px 20px;display:flex;gap:14px;align-items:center">
 <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" stroke-width="2" aria-hidden="true"><path d="M5 13l4 4L19 7"></path></svg></div>
-<div><div style="font-weight:700">Запуск за 60 дней</div><div style="font-size:13px;color:#64748b">портал закупок Нацбанка</div></div>
+<div><div style="font-weight:700">Оператор закупок квазигоссектора</div><div style="font-size:13px;color:#64748b">утверждено Министерством финансов РК</div></div>
 </div>
 </div>
 </div>
 </section>
 
-<section style="border-bottom:1px solid #e2e8f0">
-<div class="wrap" style="padding-top:36px;padding-bottom:36px">
-<div style="text-align:center;font-size:14px;color:#64748b;margin-bottom:20px">Нам доверяют</div>
-<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 32px;font-weight:700;color:#94a3b8;font-size:17px">
-<span>Байтерек</span><span>Отбасы банк</span><span>Nazarbayev University</span><span>Атамекен</span><span>KASE</span><span>БРК-Лизинг</span><span>Qarmet</span>
+<section id="clients" style="border-bottom:1px solid #e2e8f0">
+<div class="wrap" style="padding-top:40px;padding-bottom:40px">
+<div style="text-align:center;font-size:14px;color:#64748b;margin-bottom:20px">{{clientsNote}}</div>
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px 32px;font-weight:700;color:#94a3b8;font-size:15px">
+<sc-for list="{{ clients }}" as="c" hint-placeholder-count="12"><span>{{c}}</span></sc-for>
 </div>
 </div>
 </section>
 
-<section>
+<section id="services">
 <div class="wrap" style="padding-top:96px">
-<div style="text-align:center;max-width:640px;margin:0 auto 48px"><div style="color:#1d4ed8;font-weight:600;font-size:14px">УСЛУГИ</div><h2 style="font-size:40px;margin:10px 0 12px;font-weight:800">Что мы делаем</h2><p style="margin:0;color:#475569;font-size:17px;line-height:1.6">От готовых облачных решений до систем, разработанных с нуля под ваши процессы.</p></div>
+<div style="text-align:center;max-width:720px;margin:0 auto 48px"><div class="eyebrow">УСЛУГИ</div><h2 style="font-size:40px;margin:10px 0 12px;font-weight:800">Что мы делаем</h2><p style="margin:0;color:#475569;font-size:17px;line-height:1.6">{{company.promise}}</p></div>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:24px">
 <sc-for list="{{ services }}" as="s" hint-placeholder-count="4">
-<div style="border:1px solid #e2e8f0;border-radius:16px;padding:28px;background:#fff">
+<div class="card">
 <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="{{s.icon}}"></path></svg></div>
 <h3 style="font-size:19px;margin:20px 0 8px;font-weight:700">{{s.t}}</h3>
 <p style="margin:0;color:#475569;font-size:15px;line-height:1.6">{{s.d}}</p>
-<a href="#" style="display:inline-block;margin-top:16px;font-weight:600;font-size:15px">Подробнее →</a>
 </div>
 </sc-for>
 </div>
 </div>
 </section>
 
-<section>
+<section id="portals">
 <div class="wrap" style="padding-top:96px">
-<div style="text-align:center;max-width:640px;margin:0 auto 48px"><div style="color:#1d4ed8;font-weight:600;font-size:14px">ПОРТАЛЫ</div><h2 style="font-size:40px;margin:10px 0 0;font-weight:800">Наши продукты</h2></div>
+<div style="text-align:center;max-width:640px;margin:0 auto 24px"><div class="eyebrow">ПОРТАЛЫ</div><h2 style="font-size:40px;margin:10px 0 0;font-weight:800">Наши продукты</h2></div>
 <sc-for list="{{ portals }}" as="p" hint-placeholder-count="3">
 <div style="display:flex;flex-wrap:wrap;gap:56px;align-items:center;padding:32px 0;flex-direction:{{p.dir}}">
-<div class="ph" style="flex:1 1 440px;height:320px">[Скриншот {{p.name}}]</div>
+<div class="ph" style="flex:1 1 440px;height:320px">Скриншот: {{p.full}}</div>
 <div style="flex:1 1 440px;min-width:0">
-<h3 style="font-size:32px;margin:0 0 12px;font-weight:800">{{p.name}}</h3>
-<p style="margin:0 0 20px;color:#475569;font-size:17px;line-height:1.6">{{p.d}}</p>
-<sc-for list="{{ p.items }}" as="i" hint-placeholder-count="3">
-<div style="display:flex;gap:12px;align-items:center;padding:6px 0;font-size:16px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" aria-hidden="true"><path d="M5 13l4 4L19 7"></path></svg>{{i}}</div>
-</sc-for>
-<a href="#" style="display:inline-block;margin-top:20px;background:#1d4ed8;color:#fff;padding:13px 22px;border-radius:10px;font-weight:600">Перейти на портал</a>
+<div class="eyebrow" style="font-size:13px">{{p.host}}</div>
+<h3 style="font-size:30px;margin:8px 0 12px;font-weight:800;line-height:1.2">{{p.full}}</h3>
+<p style="margin:0 0 20px;color:#475569;font-size:17px;line-height:1.6">{{p.desc}}</p>
+<sc-for list="{{ p.items }}" as="i" hint-placeholder-count="4"><div style="display:flex;gap:12px;align-items:flex-start;padding:6px 0;font-size:16px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" aria-hidden="true" style="flex:0 0 auto;margin-top:2px"><path d="M5 13l4 4L19 7"></path></svg><span>{{i}}</span></div></sc-for>
+<div style="display:flex;gap:12px;margin-top:20px;flex-wrap:wrap"><a href="{{p.url}}" target="_blank" rel="noopener" class="btn" style="padding:13px 22px">{{p.cta}}</a><sc-if value="{{ p.isEep }}" hint-placeholder-val="{{ false }}"><a href="{{eepPage}}" class="btn2" style="padding:12px 20px">О портале</a></sc-if></div>
 </div>
 </div>
 </sc-for>
@@ -106,87 +112,88 @@ a{color:#1d4ed8;text-decoration:none}a:hover{color:#1e3a8a}
 
 <section style="background:#1d4ed8;color:#fff;margin-top:64px">
 <div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:24px;padding-top:56px;padding-bottom:56px;text-align:center">
-<div><div style="font-size:44px;font-weight:800">2015</div><div style="opacity:.85">год основания</div></div>
+<div><div style="font-size:44px;font-weight:800">{{company.since}}</div><div style="opacity:.85">год основания</div></div>
 <div><div style="font-size:44px;font-weight:800">3</div><div style="opacity:.85">собственных портала</div></div>
-<div><div style="font-size:44px;font-weight:800">140+</div><div style="opacity:.85">корпоративных клиентов</div></div>
-<div><div style="font-size:44px;font-weight:800">85</div><div style="opacity:.85">специалистов в команде</div></div>
+<div><div style="font-size:44px;font-weight:800">700</div><div style="opacity:.85">новых закупок на ЕЭП в неделю</div></div>
+<div><div style="font-size:44px;font-weight:800">60 дней</div><div style="opacity:.85">запуск портала для Нацбанка</div></div>
 </div>
 </section>
 
-<section style="background:#f8fafc">
-<div class="wrap" style="padding-top:96px;padding-bottom:96px">
-<div style="text-align:center;margin-bottom:48px"><div style="color:#1d4ed8;font-weight:600;font-size:14px">ОТЗЫВЫ</div><h2 style="font-size:40px;margin:10px 0 0;font-weight:800">Что говорят клиенты</h2></div>
+<section id="projects">
+<div class="wrap" style="padding-top:96px">
+<div style="text-align:center;margin-bottom:48px"><div class="eyebrow">ПРОЕКТЫ</div><h2 style="font-size:40px;margin:10px 0 0;font-weight:800">Проекты «под ключ»</h2></div>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:24px">
-<sc-for list="{{ reviews }}" as="r" hint-placeholder-count="3">
+<sc-for list="{{ projects }}" as="p" hint-placeholder-count="3">
+<div class="card" style="overflow:hidden;padding:0"><div class="ph" style="height:160px;border-radius:0">Иллюстрация проекта</div><div style="padding:24px"><span style="display:inline-block;background:#e0e9ff;color:#1d4ed8;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px">{{p.y}} · {{p.tag}}</span><h3 style="font-size:19px;margin:14px 0 10px;font-weight:700">{{p.t}}</h3><sc-for list="{{ p.items }}" as="i" hint-placeholder-count="3"><p style="margin:0 0 6px;font-size:14px;color:#475569;line-height:1.55">{{i}}</p></sc-for></div></div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section id="feedback" style="background:#f8fafc;margin-top:96px">
+<div class="wrap" style="padding-top:96px;padding-bottom:96px">
+<div style="text-align:center;margin-bottom:48px"><div class="eyebrow">ОТЗЫВЫ</div><h2 style="font-size:40px;margin:10px 0 0;font-weight:800">Отзывы клиентов</h2></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:24px">
+<sc-for list="{{ reviews }}" as="r" hint-placeholder-count="6">
 <div style="background:#fff;border-radius:16px;padding:28px;box-shadow:0 4px 16px rgba(15,23,42,.06)">
-<div style="color:#f59e0b;font-size:18px;letter-spacing:2px" aria-label="5 из 5">★★★★★</div>
-<p style="margin:14px 0 20px;font-size:16px;line-height:1.6;color:#334155">{{r.q}}</p>
-<div style="display:flex;gap:12px;align-items:center"><span style="width:44px;height:44px;border-radius:50%;background:#e0e9ff;color:#1d4ed8;font-weight:700;display:flex;align-items:center;justify-content:center">{{r.ini}}</span><div><div style="font-weight:700;font-size:15px">{{r.name}}</div><div style="font-size:13px;color:#64748b">{{r.role}}</div></div></div>
+<p style="margin:0 0 20px;font-size:15px;line-height:1.6;color:#334155">«{{r.q}}»</p>
+<div style="display:flex;gap:12px;align-items:center"><span style="width:44px;height:44px;border-radius:50%;background:#e0e9ff;color:#1d4ed8;font-weight:700;display:flex;align-items:center;justify-content:center;flex:0 0 auto">{{r.ini}}</span><div style="font-weight:700;font-size:15px">{{r.who}}</div></div>
 </div>
 </sc-for>
 </div>
 </div>
 </section>
 
-<section>
+<section id="news">
 <div class="wrap" style="padding-top:96px;padding-bottom:96px">
-<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:40px"><div><div style="color:#1d4ed8;font-weight:600;font-size:14px">НОВОСТИ</div><h2 style="font-size:40px;margin:10px 0 0;font-weight:800">Последние новости</h2></div><a href="#" style="font-weight:600">Все новости →</a></div>
+<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:40px"><div><div class="eyebrow">НОВОСТИ</div><h2 style="font-size:40px;margin:10px 0 0;font-weight:800">Последние новости</h2></div><span style="font-size:13px;color:#64748b">раздел обновляется из админ-панели</span></div>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:24px">
 <sc-for list="{{ news }}" as="n" hint-placeholder-count="3">
-<a href="#" style="display:block;border:1px solid #e2e8f0;border-radius:16px;overflow:hidden;color:#0f172a">
-<div class="ph" style="height:190px;border-radius:0">[Изображение]</div>
-<div style="padding:22px"><div style="font-size:13px;color:#64748b">{{n.d}} · <span style="color:#1d4ed8">{{n.tag}}</span></div><div style="font-size:19px;font-weight:700;line-height:1.35;margin-top:10px">{{n.t}}</div><p style="margin:10px 0 0;font-size:15px;color:#475569;line-height:1.55">{{n.x}}</p></div>
-</a>
+<article class="card" style="overflow:hidden;padding:0"><div class="ph" style="height:170px;border-radius:0">Изображение новости</div><div style="padding:22px"><div style="font-size:13px;color:#64748b">{{n.d}} · <span style="color:#1d4ed8">{{n.tag}}</span></div><h3 style="font-size:18px;font-weight:700;line-height:1.4;margin:10px 0 8px">{{n.t}}</h3><p style="margin:0;font-size:14px;color:#475569;line-height:1.55">{{n.x}}</p></div></article>
 </sc-for>
 </div>
 </div>
 </section>
 
-<section>
+<section id="contacts">
 <div class="wrap" style="padding-bottom:96px">
-<div style="background:#eef3ff;border-radius:24px;padding:48px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between">
-<div style="flex:1 1 480px"><h2 style="font-size:34px;margin:0;font-weight:800">Готовы обсудить ваш проект?</h2><p style="margin:10px 0 0;color:#475569;font-size:17px">Оставьте заявку — менеджер свяжется в течение рабочего дня.</p></div>
-<a href="#" style="background:#1d4ed8;color:#fff;padding:16px 28px;border-radius:10px;font-weight:600">Оставить заявку</a>
+<div style="background:#eef3ff;border-radius:24px;padding:48px;display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start;justify-content:space-between">
+<div style="flex:1 1 420px"><h2 style="font-size:34px;margin:0;font-weight:800">Станьте клиентом MITWORK</h2><p style="margin:10px 0 0;color:#475569;font-size:17px;line-height:1.6">Ответим на вопросы, расскажем об условиях, сделаем индивидуальное предложение.</p></div>
+<div style="flex:1 1 320px;display:grid;gap:10px;font-size:15px">
+<div><b>Эл. адрес:</b> <a href="mailto:{{company.email}}">{{company.email}}</a></div>
+<div><b>Телефон:</b> <a href="{{company.phoneHref}}">{{company.phone}}</a> · <a href="{{company.whatsapp}}" target="_blank" rel="noopener">WhatsApp</a></div>
+<div><b>Техподдержка:</b> <a href="mailto:{{support}}">{{support}}</a> · {{company.supportPhone}} <span style="color:#64748b">({{company.supportPhoneNote}})</span></div>
+<div><b>Адрес:</b> {{company.address}}</div>
+</div>
 </div>
 </div>
 </section>
 
 <footer style="background:#f1f5f9;border-top:1px solid #e2e8f0">
 <div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:32px;padding-top:56px;padding-bottom:40px;font-size:15px">
-<div><div style="font-weight:800;font-size:20px">MITWORK</div><p style="color:#475569;line-height:1.6;margin:12px 0 0">Электронные системы для бизнеса и госсектора Казахстана.</p></div>
-<div><div style="font-weight:700;margin-bottom:12px">Порталы</div><div style="display:grid;gap:8px"><a href="#">ЕЭП</a><a href="#">E-DOC</a><a href="#">GetContract</a></div></div>
-<div><div style="font-weight:700;margin-bottom:12px">Компания</div><div style="display:grid;gap:8px"><a href="#">Услуги</a><a href="#">Проекты</a><a href="#">Новости</a><a href="#">Вакансии</a></div></div>
-<div><div style="font-weight:700;margin-bottom:12px">Контакты</div><div style="display:grid;gap:8px;color:#475569"><span>+7 701 034-77-14</span><span>info@mitwork.kz</span><span>support@mitwork.kz</span></div></div>
+<div><div style="font-weight:800;font-size:20px">MITWORK</div><p style="color:#475569;line-height:1.6;margin:12px 0 0">{{company.desc2}}</p></div>
+<div><div style="font-weight:700;margin-bottom:12px">Порталы</div><div style="display:grid;gap:8px"><sc-for list="{{ portals }}" as="p" hint-placeholder-count="3"><a href="{{p.url}}" target="_blank" rel="noopener">{{p.full}}</a></sc-for></div></div>
+<div><div style="font-weight:700;margin-bottom:12px">Компания</div><div style="display:grid;gap:8px"><sc-for list="{{ nav }}" as="n" hint-placeholder-count="8"><a href="{{n.h}}">{{n.t}}</a></sc-for><a href="{{vacancies}}" target="_blank" rel="noopener">Вакансии</a></div></div>
+<div><div style="font-weight:700;margin-bottom:12px">Контакты</div><div style="display:grid;gap:8px;color:#475569"><a href="{{company.phoneHref}}" style="color:#475569">{{company.phone}}</a><a href="mailto:{{company.email}}" style="color:#475569">{{company.email}}</a><a href="mailto:{{support}}" style="color:#475569">{{support}}</a><span>{{company.address}}</span></div></div>
 </div>
-<div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:20px;padding-bottom:28px;border-top:1px solid #e2e8f0;font-size:13px;color:#64748b"><span>© ТОО «MITWORK», 2015–2026. Все права защищены.</span><span>LinkedIn · Instagram · Threads · Facebook</span></div>
+<div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:20px;padding-bottom:28px;border-top:1px solid #e2e8f0;font-size:13px;color:#64748b"><span>© {{company.legal}}, {{company.since}}–{{year}}. Все права защищены.</span><span style="display:flex;gap:14px"><sc-for list="{{ social }}" as="s" hint-placeholder-count="4"><a href="{{s.h}}" target="_blank" rel="noopener" style="color:#64748b">{{s.t}}</a></sc-for></span></div>
 </footer>
-</div></script>
-<script type="text/x-dc" id="dc-logic">
-class Component extends DCLogic {
+</div>
+</script>
+<script type="text/x-dc" id="dc-logic">class Component extends DCLogic {
   renderVals() {
-    return {
-      services: [
-        { t: 'Внедрение электронных систем', d: 'Готовые облачные решения, настройка и обучение персонала.', icon: 'M4 6h16M4 12h16M4 18h10' },
-        { t: 'Обучение закупкам на ЕЭП', d: 'Курсы для заказчиков и поставщиков, очно и онлайн.', icon: 'M12 4l9 5-9 5-9-5 9-5zM5 12v5l7 4 7-4v-5' },
-        { t: 'Управление ИТ-проектами', d: 'Ведём проект от требований до ввода в эксплуатацию.', icon: 'M4 19V9M10 19V5M16 19v-7M22 19H2' },
-        { t: 'Разработка ПО на заказ', d: 'Порталы и интеграции под требования госсектора и ИБ.', icon: 'M8 9l-4 3 4 3M16 9l4 3-4 3M14 5l-4 14' }
-      ],
-      portals: [
-        { name: 'ЕЭП', dir: 'row', d: 'Евразийский электронный портал — платформа онлайн-закупок для холдингов, нацкомпаний и бизнеса.', items: ['Около 40 вариантов закупок', 'Около 700 новых закупок в неделю', 'Утверждён оператором закупок квазигоссектора'] },
-        { name: 'E-DOC', dir: 'row-reverse', d: 'Подписание и отправка документов с юридической силой из любой точки.', items: ['Конструктор бизнес-процессов', 'Интеграция с 1С и ЕЭП', 'Соответствие законодательству РК'] },
-        { name: 'GetContract', dir: 'row', d: 'Подбор поставщиков по критериям и сбор коммерческих предложений.', items: ['Данные о партнёрах', 'Цены по 50 000 наименований ЕНС ТРУ', 'Запрос КП в один клик'] }
-      ],
-      reviews: [
-        { q: 'Портал запустили за два месяца — от требований до первой закупки. Отличная команда.', ini: 'АК', name: 'Айгерим К.', role: 'Директор по закупкам, финансовый институт' },
-        { q: 'E-DOC полностью убрал бумажные согласования между нашими филиалами.', ini: 'ДС', name: 'Данияр С.', role: 'Руководитель АХО, банк' },
-        { q: 'Техподдержка отвечает по регламенту, ни одна заявка не потерялась.', ini: 'МБ', name: 'Марат Б.', role: 'Начальник ИТ-отдела, нацкомпания' }
-      ],
-      news: [
-        { d: '28.11.2026', tag: 'Компания', t: 'MITWORK — партнёр форума Digital Bridge 2026', x: 'Рассказали, как запустить портал закупок для холдинга за 75 дней.' },
-        { d: '19.11.2026', tag: 'E-DOC', t: 'Конструктор маршрутов согласования в E-DOC', x: 'Маршруты теперь настраиваются без программиста.' },
-        { d: '05.11.2026', tag: 'Проекты', t: 'Портал закупок для энергохолдинга', x: '12 дочерних компаний перешли на единую площадку.' }
-      ]
-    };
+    const v = window.mwVals({ on: 'color:#1d4ed8;font-weight:700', off: 'color:#0f172a', blocks: {
+      line: 'height:8px;background:#e2e8f0;border-radius:4px', short: 'height:8px;background:#e2e8f0;border-radius:4px;width:40%',
+      filt: 'height:18px;border:2px dashed #94a3b8;border-radius:6px', big: 'height:56px;background:#1d4ed8;border-radius:8px', ban: 'height:30px;background:#1d4ed8;border-radius:8px' },
+      plain: 'flex:1 1 240px;border:1px solid #e2e8f0;border-radius:16px;padding:28px;background:#fff', hot: 'flex:1 1 240px;border:2px solid #1d4ed8;border-radius:16px;padding:27px;background:#eef3ff',
+      tariffPlain: 'border:1px solid #e2e8f0;border-radius:16px;padding:24px;background:#fff', tariffHot: 'border:2px solid #1d4ed8;border-radius:16px;padding:23px;background:#eef3ff',
+      geoFirst: 'background:#e0e9ff;color:#1d4ed8;border-radius:999px;padding:8px 16px;font-weight:600', geoRest: 'background:#f1f5f9;border-radius:999px;padding:8px 16px;font-weight:600' });
+    const icons = ['M4 6h16M4 12h16M4 18h10', 'M12 4l9 5-9 5-9-5 9-5zM5 12v5l7 4 7-4v-5', 'M4 19V9M10 19V5M16 19v-7M22 19H2', 'M8 9l-4 3 4 3M16 9l4 3-4 3M14 5l-4 14'];
+    return Object.assign(v, {
+      services: v.services.map((s, i) => Object.assign({}, s, { icon: icons[i] })),
+      portals: v.portals.map((p, i) => Object.assign({}, p, { dir: i % 2 ? 'row-reverse' : 'row' })),
+      reviews: v.reviews.map(r => Object.assign({}, r, { ini: r.who.replace(/[«»"]/g, '').split(/\s+/).filter(w => /^[A-Za-zА-Яа-яЁё]/.test(w)).slice(0, 2).map(w => w[0].toUpperCase()).join('') }))
+    });
   }
 }
 </script>

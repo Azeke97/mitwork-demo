@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Евразийский электронный портал — C2 · Схема линий — MITWORK</title>
+<meta name="description" content="MITWORK — казахстанская IT-компания по разработке электронных систем для бизнеса. Евразийский электронный портал закупок, E-Doc, GetContract.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700;800&amp;family=JetBrains+Mono:wght@500&amp;display=swap">
+<style>
+body{margin:0;background:#fbfbf8}
+a{color:#1a1c22;text-decoration:none}a:hover{color:#00a37e}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+.dot{width:22px;height:22px;border-radius:50%;background:#fff;box-sizing:border-box;flex:0 0 auto}
+.pill{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:6px 14px;font-weight:700;font-size:13px;color:#fff}
+.card{background:#fff;border:1px solid #e4e4dc;border-radius:28px;padding:32px}
+section[id]{scroll-margin-top:74px}
+</style>
+<style>html{scroll-behavior:smooth}body{overflow-x:hidden}#dc-root a{text-decoration:none}.demo-bar{position:fixed;right:16px;bottom:16px;z-index:99;display:flex;gap:8px;font:600 13px system-ui,sans-serif}.demo-bar a{background:#111;color:#fff !important;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.2)}</style>
+</head>
+<body>
+<div id="dc-root"></div>
+<nav class="demo-bar" aria-label="Демо"><a href="../../../index.html">← Все дизайны</a></nav>
+<script>window.DC_BASE="../";window.DC_PAGE="eep";</script>
+<script src="../../../assets/content.js"></script>
+<script src="../../../assets/base.js"></script>
+<script type="text/x-template" id="dc-tpl">
+<div style="font-family:Onest,system-ui,sans-serif;color:#1a1c22;background:#fbfbf8">
+
+<header style="border-bottom:1px solid #e4e4dc;position:sticky;top:0;background:#fbfbf8;z-index:20">
+<div class="wrap" style="display:flex;align-items:center;gap:24px;height:72px;flex-wrap:wrap">
+<a href="{{base}}" style="display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.04em"><span style="width:30px;height:30px;border-radius:50%;border:6px solid #ffd525;box-sizing:border-box"></span>MITWORK</a>
+<nav aria-label="Основное меню" style="display:flex;gap:20px;font-size:15px;flex:1;flex-wrap:wrap;font-weight:500">
+<sc-for list="{{ nav }}" as="n" hint-placeholder-count="8"><a href="{{n.h}}" style="{{n.st}}">{{n.t}}</a></sc-for>
+<a href="{{vacancies}}" target="_blank" rel="noopener" style="color:#62646c">Вакансии ↗</a>
+</nav>
+<span class="mono" style="font-size:13px;color:#62646c"><b style="color:#1a1c22">РУС</b> · ҚАЗ</span>
+<a href="{{base}}#contacts" style="background:#1a1c22;color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;font-size:14px">Связаться</a>
+</div>
+</header>
+<section>
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:40px;padding-top:72px;padding-bottom:80px;align-items:center">
+<div style="flex:1 1 520px;min-width:0">
+<div class="mono" style="font-size:13px;color:#62646c;margin-bottom:16px"><a href="{{base}}">Главная</a> / Порталы / ЕЭП</div>
+<span class="pill" style="background:#00a37e">Линия 01</span>
+<h1 style="font-size:clamp(34px,7vw,60px);line-height:1.02;margin:24px 0 0;font-weight:800;letter-spacing:-.03em">{{eep.title}}</h1>
+<p style="font-size:19px;line-height:1.55;max-width:560px;margin:24px 0 0;color:#3f424b">{{eep.lead}}</p>
+<div style="display:flex;gap:12px;margin-top:36px;flex-wrap:wrap"><a href="{{eep.links.portal}}" target="_blank" rel="noopener" style="background:#00a37e;color:#fff;padding:18px 28px;border-radius:999px;font-weight:700">Зарегистрироваться ↗</a><a href="{{eep.links.login}}" target="_blank" rel="noopener" style="border:2px solid #1a1c22;padding:16px 26px;border-radius:999px;font-weight:700">Войти в портал ↗</a></div>
+</div>
+<div class="card" style="flex:1 1 420px;min-width:0">
+<div class="mono" style="font-size:12px;color:#62646c">ОТКРЫТЫЕ РАЗДЕЛЫ ПОРТАЛА</div>
+<div style="border-left:6px solid #00a37e;margin:20px 0 0 8px">
+<a href="{{eep.links.buys}}" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:14px;margin-left:-14px;padding:12px 0;font-weight:700"><span class="dot" style="border:5px solid #00a37e"></span>Объявления о закупках ↗</a>
+<a href="{{eep.links.lots}}" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:14px;margin-left:-14px;padding:12px 0;font-weight:700"><span class="dot" style="border:5px solid #00a37e"></span>Лоты ↗</a>
+<a href="{{eep.links.plans}}" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:14px;margin-left:-14px;padding:12px 0;font-weight:700"><span class="dot" style="border:5px solid #00a37e"></span>Планы закупок ↗</a>
+<a href="{{eep.links.rnu}}" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:14px;margin-left:-14px;padding:12px 0;font-weight:700"><span class="dot" style="border:5px solid #00a37e"></span>Реестр недобросовестных участников ↗</a>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background:#ffd525">
+<div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:24px;padding-top:44px;padding-bottom:44px">
+<sc-for list="{{ eep.stats }}" as="s" hint-placeholder-count="4"><div><div style="font-size:48px;font-weight:800;line-height:1">{{s.v}}</div><div style="margin-top:6px;font-weight:500">{{s.k}}</div></div></sc-for>
+</div>
+</section>
+
+<section id="customers">
+<div class="wrap" style="padding-top:104px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:24px">
+<div class="card" style="border-top:14px solid #00a37e"><h2 style="font-size:34px;margin:0 0 12px;font-weight:800">{{eep.customers.t}}</h2><p style="font-size:16px;line-height:1.6;color:#3f424b;margin:0 0 20px">{{eep.customers.d}}</p><div style="border-left:6px solid #00a37e;margin-left:8px"><sc-for list="{{ eep.customers.items }}" as="i" hint-placeholder-count="6"><div style="display:flex;align-items:flex-start;gap:14px;margin-left:-14px;padding:8px 0;font-size:15px;font-weight:500"><span class="dot" style="border:5px solid #00a37e"></span><span>{{i}}</span></div></sc-for></div><a href="#contacts" style="display:inline-block;margin-top:20px;background:#00a37e;color:#fff;padding:14px 22px;border-radius:999px;font-weight:700">{{eep.customers.cta}}</a></div>
+<div id="suppliers" class="card" style="border-top:14px solid #ff7a1a"><h2 style="font-size:34px;margin:0 0 12px;font-weight:800">{{eep.suppliers.t}}</h2><p style="font-size:16px;line-height:1.6;color:#3f424b;margin:0 0 20px">{{eep.suppliers.d}}</p><div style="border-left:6px solid #ff7a1a;margin-left:8px"><sc-for list="{{ eep.suppliers.items }}" as="i" hint-placeholder-count="5"><div style="display:flex;align-items:flex-start;gap:14px;margin-left:-14px;padding:8px 0;font-size:15px;font-weight:500"><span class="dot" style="border:5px solid #ff7a1a"></span><span>{{i}}</span></div></sc-for></div><a href="{{eep.links.portal}}" target="_blank" rel="noopener" style="display:inline-block;margin-top:20px;border:2px solid #1a1c22;padding:12px 20px;border-radius:999px;font-weight:700">{{eep.suppliers.cta}} ↗</a></div>
+</div>
+</section>
+
+<section>
+<div class="wrap" style="padding-top:104px">
+<h2 style="font-size:48px;margin:0 0 8px;font-weight:800;letter-spacing:-.02em">Все виды закупок</h2>
+<p class="mono" style="color:#62646c;font-size:13px;margin:0 0 32px">{{eep.kindsNote}}</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><sc-for list="{{ kinds }}" as="k" hint-placeholder-count="5"><span style="border:2px solid #1a1c22;border-radius:999px;padding:14px 22px;font-weight:700;background:#fff">{{k.t}}</span></sc-for></div>
+</div>
+</section>
+
+<section>
+<div class="wrap" style="padding-top:104px">
+<h2 style="font-size:48px;margin:0 0 32px;font-weight:800;letter-spacing:-.02em">ЕЭП гарантирует честность торгов</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:20px">
+<sc-for list="{{ trust }}" as="t" hint-placeholder-count="4"><div style="{{t.st}}"><h3 style="font-size:22px;margin:0 0 8px;font-weight:800">{{t.t}}</h3><p style="margin:0;font-size:15px;line-height:1.6">{{t.d}}</p></div></sc-for>
+</div>
+</div>
+</section>
+
+<section id="tariffs">
+<div class="wrap" style="padding-top:104px">
+<h2 style="font-size:48px;margin:0 0 32px;font-weight:800;letter-spacing:-.02em">Тарифы для поставщиков</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:16px">
+<sc-for list="{{ eepTariffs }}" as="p" hint-placeholder-count="5"><div style="{{p.st}}"><div class="mono" style="font-size:12px;color:#62646c">{{p.tag}}</div><div style="font-size:38px;font-weight:800;margin:14px 0 2px">{{p.price}}</div><div style="font-size:14px;color:#62646c">{{p.per}}</div><div style="font-size:15px;font-weight:700;margin-top:20px">{{p.max}}</div><div style="font-size:14px;color:#3f424b;margin-top:8px;line-height:1.5">{{p.note}}</div></div></sc-for>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap" style="padding-top:104px;display:flex;flex-wrap:wrap;gap:24px">
+<div style="flex:1 1 380px"><h2 style="font-size:44px;margin:0;font-weight:800;letter-spacing:-.02em">Аккредитация</h2><p style="font-size:16px;line-height:1.6;color:#3f424b;margin:16px 0 0;max-width:460px">{{eep.accreditation.d}}</p></div>
+<sc-for list="{{ accr }}" as="a" hint-placeholder-count="2"><div style="{{a.st}}"><div class="mono" style="font-size:12px;color:#62646c">{{a.t}}</div><div style="font-size:40px;font-weight:800;margin:10px 0">{{a.time}}</div><div style="font-weight:700">{{a.price}}</div></div></sc-for>
+</div>
+</section>
+
+<section>
+<div class="wrap" style="padding-top:104px;display:flex;flex-wrap:wrap;gap:40px">
+<div style="flex:1 1 320px"><h2 style="font-size:44px;margin:0;font-weight:800;letter-spacing:-.02em">Техподдержка</h2><p style="font-size:16px;line-height:1.6;color:#3f424b;margin:16px 0 0">{{eep.support.d}}</p><div style="margin-top:16px;font-weight:700"><a href="mailto:{{support}}">{{support}}</a> · {{company.supportPhone}} <span class="mono" style="font-size:12px;font-weight:500;color:#62646c">({{company.supportPhoneNote}})</span></div></div>
+<div style="flex:2 1 520px;display:grid;gap:12px"><sc-for list="{{ eep.support.options }}" as="o" hint-placeholder-count="3"><div class="card" style="padding:22px 26px"><div style="font-size:19px;font-weight:800">{{o.t}}</div><div style="font-size:15px;color:#3f424b;margin-top:6px;line-height:1.55">{{o.d}}</div></div></sc-for></div>
+</div>
+</section>
+
+<section id="docs">
+<div class="wrap" style="padding-top:104px;padding-bottom:104px">
+<h2 style="font-size:36px;margin:0 0 24px;font-weight:800;letter-spacing:-.02em">Документы и инструкции</h2>
+<sc-for list="{{ eep.docs }}" as="d" hint-placeholder-count="6"><a href="{{d.h}}" target="_blank" rel="noopener" style="display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-top:1px solid #e4e4dc;font-weight:700"><span>{{d.t}}</span><span style="color:#00a37e">↗</span></a></sc-for>
+</div>
+</section>
+
+<section id="contacts" style="background:#e9f7f2">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:40px;padding-top:72px;padding-bottom:72px;align-items:center">
+<div style="flex:2 1 480px"><h2 style="font-size:44px;font-weight:800;margin:0;line-height:1.05;letter-spacing:-.02em">Стать заказчиком на Евразийском электронном портале</h2><p style="font-size:18px;color:#3f424b;margin:16px 0 0">Ответим на вопросы, расскажем об условиях, сделаем индивидуальное предложение.</p></div>
+<div style="flex:1 1 300px;display:grid;gap:8px;font-size:18px;font-weight:700"><sc-for list="{{ eep.emails }}" as="e" hint-placeholder-count="3"><a href="mailto:{{e}}">{{e}}</a></sc-for><a href="{{company.phoneHref}}">{{company.phone}}</a></div>
+</div>
+</section>
+
+<footer>
+<div class="wrap mono" style="display:flex;flex-wrap:wrap;gap:16px 24px;justify-content:space-between;padding-top:32px;padding-bottom:32px;font-size:13px;color:#3f424b">
+<span>© {{company.legal}}, {{company.since}}–{{year}}. Все права защищены</span>
+<span style="display:flex;gap:14px;flex-wrap:wrap"><sc-for list="{{ portals }}" as="p" hint-placeholder-count="3"><a href="{{p.url}}" target="_blank" rel="noopener" style="color:#3f424b">{{p.name}}</a></sc-for></span>
+<span style="display:flex;gap:14px;flex-wrap:wrap"><sc-for list="{{ social }}" as="s" hint-placeholder-count="4"><a href="{{s.h}}" target="_blank" rel="noopener" style="color:#3f424b">{{s.t}}</a></sc-for></span>
+</div>
+</footer>
+</div>
+</script>
+<script type="text/x-dc" id="dc-logic">class Component extends DCLogic {
+  renderVals() {
+    const g = '#00a37e', o = '#ff7a1a', b = '#2f6bff';
+    const v = window.mwVals({ on: 'color:#00a37e;font-weight:700', off: 'color:#1a1c22', blocks: {
+      line: 'height:8px;background:#e4e4dc;border-radius:4px', short: 'height:8px;background:#e4e4dc;border-radius:4px;width:40%',
+      filt: 'height:16px;border:2px dashed #b9bdb5;border-radius:6px', big: 'height:56px;background:#00a37e;border-radius:8px', ban: 'height:30px;background:#00a37e;border-radius:8px' },
+      plain: 'background:#fff;border:1px solid #e4e4dc;border-radius:28px;padding:28px', hot: 'background:#d9f3ea;border:2px solid #00a37e;border-radius:28px;padding:27px',
+      whyBoxes: ['background:#d9f3ea;border-radius:28px;padding:32px', 'background:#ffe6d3;border-radius:28px;padding:32px', 'background:#dfe8ff;border-radius:28px;padding:32px'], cols: ['#00a37e', '#ff7a1a', '#2f6bff'] });
+    const cols = [g, o, b];
+    const tagc = { 'ЕЭП': '#00775c', 'E-Doc': '#d95f0e', 'Обучение': b };
+    return Object.assign(v, {
+      portals: v.portals.map((p, i) => Object.assign({}, p, { c: cols[i] })),
+      projects: v.projects.map((p, i) => Object.assign({}, p, { bg: ['#d9f3ea', '#ffe6d3', '#dfe8ff'][i] })),
+      reviews: v.reviews.map((r, i) => Object.assign({}, r, { c: cols[i % 3] })),
+      news: v.news.map(n => Object.assign({}, n, { c: tagc[n.tag] || '#1a1c22' }))
+    });
+  }
+}
+</script>
+<script src="../../../assets/dc-runtime.js"></script>
+</body>
+</html>

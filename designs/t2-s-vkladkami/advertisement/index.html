@@ -4,82 +4,88 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Реклама на ЕЭП — T2 · Корпоративный с вкладками — MITWORK</title>
+<meta name="description" content="MITWORK — казахстанская IT-компания по разработке электронных систем для бизнеса. Евразийский электронный портал закупок, E-Doc, GetContract.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;display=swap">
 <style>
 body{margin:0;background:#fff}
 a{color:#027a69;text-decoration:none}a:hover{color:#015548}
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px;box-sizing:border-box}
-.ph{background:#e6f2ef;display:flex;align-items:center;justify-content:center;color:#4b635d;font-size:14px}
+.ph{background:#e6f2ef;display:flex;align-items:center;justify-content:center;color:#4b635d;font-size:14px;text-align:center;padding:12px;box-sizing:border-box}
 .inp{width:100%;box-sizing:border-box;border:1px solid #cfdad7;border-radius:8px;padding:14px 16px;font:inherit;font-size:15px;background:#fff}
+.btn{display:inline-block;background:#02a68e;color:#fff;padding:14px 26px;border-radius:6px;font-weight:700}
+.btn2{display:inline-block;background:#fff;color:#1c2b28;padding:14px 26px;border-radius:6px;font-weight:700;border:1px solid #cfdad7}
+.h2{font-size:36px;font-weight:800;margin:0;text-align:center}
+.chk{width:24px;height:24px;border-radius:50%;background:#02a68e;color:#fff;font-size:13px;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+section[id]{scroll-margin-top:84px}
 </style>
-<style>#dc-root a{text-decoration:none}.demo-bar{position:fixed;right:16px;bottom:16px;z-index:99;display:flex;gap:8px;font:600 13px system-ui,sans-serif}.demo-bar a{background:#111;color:#fff !important;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.2)}</style>
+<style>html{scroll-behavior:smooth}body{overflow-x:hidden}#dc-root a{text-decoration:none}.demo-bar{position:fixed;right:16px;bottom:16px;z-index:99;display:flex;gap:8px;font:600 13px system-ui,sans-serif}.demo-bar a{background:#111;color:#fff !important;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.2)}</style>
 </head>
 <body>
 <div id="dc-root"></div>
 <nav class="demo-bar" aria-label="Демо"><a href="../../../index.html">← Все дизайны</a></nav>
-<script type="text/x-template" id="dc-tpl"><div style="font-family:Montserrat,system-ui,sans-serif;color:#1c2b28;background:#fff">
+<script>window.DC_BASE="../";window.DC_PAGE="ad";</script>
+<script src="../../../assets/content.js"></script>
+<script src="../../../assets/base.js"></script>
+<script type="text/x-template" id="dc-tpl">
+<div style="font-family:Montserrat,system-ui,sans-serif;color:#1c2b28;background:#fff">
 
-<header style="background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.06)">
-<div class="wrap" style="display:flex;align-items:center;gap:32px;height:80px;flex-wrap:wrap">
-<a href="../" style="display:flex;align-items:center;gap:10px;color:#1c2b28;font-weight:800;font-size:20px"><span style="width:38px;height:38px;background:#ffd525;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:13px">MW</span>MITWORK</a>
-<nav style="display:flex;gap:20px;font-size:13px;font-weight:600;flex:1;flex-wrap:wrap;text-transform:uppercase">
-<a href="../" style="color:#1c2b28">Услуги</a><a href="../" style="color:#1c2b28">Порталы</a><a href="../" style="color:#1c2b28">Проекты</a><a href="../" style="color:#1c2b28">Клиенты</a><a href="../" style="color:#1c2b28">Новости</a><a href="../" style="color:#1c2b28">Контакты</a><a href="./" aria-current="page" style="color:#1c2b28">Реклама</a>
+<header style="background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.06);position:sticky;top:0;z-index:20">
+<div class="wrap" style="display:flex;align-items:center;gap:24px;height:80px;flex-wrap:wrap">
+<a href="{{base}}" style="display:flex;align-items:center;gap:10px;color:#1c2b28;font-weight:800;font-size:20px"><span style="width:38px;height:38px;background:#ffd525;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:13px">MW</span>MITWORK</a>
+<nav aria-label="Основное меню" style="display:flex;gap:16px;font-size:12px;font-weight:600;flex:1;flex-wrap:wrap;text-transform:uppercase">
+<sc-for list="{{ nav }}" as="n" hint-placeholder-count="8"><a href="{{n.h}}" style="{{n.st}}">{{n.t}}</a></sc-for>
+<a href="{{vacancies}}" target="_blank" rel="noopener" style="color:#4b635d">Вакансии</a>
 </nav>
-<span style="font-size:14px;font-weight:600">+7 701 034-77-14</span>
-<a href="../" style="border:2px solid #02a68e;color:#027a69;padding:10px 18px;border-radius:6px;font-weight:700;font-size:14px">Заказать звонок</a>
+<a href="{{base}}#contacts" style="border:2px solid #02a68e;color:#027a69;padding:10px 18px;border-radius:6px;font-weight:700;font-size:14px">Оставить заявку</a>
 </div>
-</header><section style="background:#eef7f5">
+</header>
+<section style="background:#eef7f5">
 <div class="wrap" style="padding-top:72px;padding-bottom:72px;text-align:center">
-<div style="font-size:13px;color:#4b635d"><a href="../">Главная</a> / Услуги / Реклама</div>
-<h1 style="font-size:50px;line-height:1.15;margin:18px auto 0;font-weight:800;max-width:900px">Размещение рекламы на <span style="color:#027a69">Евразийском электронном портале</span></h1>
-<p style="font-size:19px;line-height:1.6;color:#4b635d;margin:20px auto 0;max-width:680px">Рекламные баннеры на портале закупок квазигосударственного сектора РК — третьем по величине портале закупок в Казахстане.</p>
-<a href="#contacts" style="display:inline-block;margin-top:32px;background:#02a68e;color:#fff;padding:16px 32px;border-radius:6px;font-weight:700">Получить предложение</a>
+<div style="font-size:13px;color:#4b635d"><a href="{{base}}">Главная</a> / Услуги / Реклама</div>
+<h1 style="font-size:clamp(34px,7vw,46px);line-height:1.15;margin:18px auto 0;font-weight:800;max-width:900px">{{ad.title}}</h1>
+<p style="font-size:19px;line-height:1.6;color:#4b635d;margin:20px auto 0;max-width:680px">{{ad.subtitle}}</p>
+<div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:24px"><sc-for list="{{ ad.points }}" as="p" hint-placeholder-count="3"><span style="background:#fff;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600">✓ {{p.t}}</span></sc-for></div>
+<a href="#contacts" class="btn" style="margin-top:32px;padding:16px 32px">Получить предложение</a>
 </div>
 </section>
 
 <section>
 <div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:24px;padding-top:56px;padding-bottom:56px;border-bottom:1px solid #e3ebe9">
-<div style="text-align:center"><div style="font-size:42px;font-weight:800;color:#027a69">50 000</div><div style="font-size:14px;color:#4b635d">уникальных посетителей в месяц</div></div>
-<div style="text-align:center"><div style="font-size:42px;font-weight:800;color:#027a69">200</div><div style="font-size:14px;color:#4b635d">новых тендеров каждый день</div></div>
-<div style="text-align:center"><div style="font-size:42px;font-weight:800;color:#027a69">20 мин</div><div style="font-size:14px;color:#4b635d">среднее время на сайте</div></div>
+<sc-for list="{{ ad.numbers }}" as="n" hint-placeholder-count="3"><div style="text-align:center"><div style="font-size:42px;font-weight:800;color:#027a69">{{n.v}}</div><div style="font-size:14px;color:#4b635d;line-height:1.5">{{n.k}}</div></div></sc-for>
 </div>
 </section>
 
 <section id="formats">
 <div class="wrap" style="padding-top:88px">
-<h2 style="font-size:36px;font-weight:800;margin:0 0 32px;text-align:center">Рекламные места</h2>
+<h2 class="h2" style="margin-bottom:32px">{{ad.slotsTitle}}</h2>
 <div role="tablist" aria-label="Рекламные места" style="display:flex;justify-content:center;gap:8px;flex-wrap:wrap;border-bottom:2px solid #e3ebe9">
-<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="3">
-<button type="button" role="tab" onClick="{{ t.pick }}" style="{{t.st}}">{{t.name}}</button>
-</sc-for>
+<sc-for list="{{ slotTabs }}" as="t" hint-placeholder-count="3"><button type="button" role="tab" onClick="{{ t.pick }}" style="{{t.st}}">{{t.name}}</button></sc-for>
 </div>
 <div style="display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding-top:40px">
-<div style="flex:1 1 420px;min-width:0"><h3 style="font-size:30px;margin:0 0 12px;font-weight:800">{{cur.title}}</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#4b635d">{{cur.d}}</p></div>
-<div style="flex:1 1 440px;border:1px solid #cfdad7;border-radius:12px;padding:20px;display:grid;gap:10px;background:#f6f9f8" aria-hidden="true">
-<sc-for list="{{ cur.blocks }}" as="b" hint-placeholder-count="5"><div style="{{b}}"></div></sc-for>
-</div>
+<div style="flex:1 1 420px;min-width:0"><div style="font-size:13px;color:#027a69;font-weight:600">{{slot.page}}</div><h3 style="font-size:30px;margin:8px 0 12px;font-weight:800">{{slot.t}}</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#4b635d">{{slot.d}}</p></div>
+<div style="flex:1 1 440px;border:1px solid #cfdad7;border-radius:12px;padding:20px;display:grid;gap:10px;background:#f6f9f8" aria-hidden="true"><sc-for list="{{ slot.blocks }}" as="b" hint-placeholder-count="5"><div style="{{b}}"></div></sc-for></div>
 </div>
 </div>
 </section>
 
 <section style="background:#f6f9f8;margin-top:88px">
 <div class="wrap" style="padding-top:88px;padding-bottom:88px">
-<h2 style="font-size:36px;font-weight:800;margin:0 0 12px;text-align:center">Аудитория портала</h2>
-<p style="text-align:center;color:#4b635d;margin:0 auto 40px;font-size:17px;max-width:720px;line-height:1.6">Заказчики Казахстана и поставщики Евразии и Европы: предприниматели, руководители и лица, принимающие решения, из всех регионов РК.</p>
+<h2 class="h2">{{ad.descTitle}}</h2>
+<p style="text-align:center;color:#4b635d;margin:12px auto 40px;font-size:17px;max-width:760px;line-height:1.6">{{ad.desc}}</p>
+<div style="font-size:13px;color:#4b635d;text-align:center;margin-bottom:12px">{{ad.geoTitle}}</div>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(160px,100%),1fr));gap:12px">
-<div style="background:#fff;border-radius:10px;padding:18px;text-align:center;font-weight:700;border-bottom:3px solid #02a68e">Казахстан</div><div style="background:#fff;border-radius:10px;padding:18px;text-align:center;font-weight:700">Россия</div><div style="background:#fff;border-radius:10px;padding:18px;text-align:center;font-weight:700">Китай</div><div style="background:#fff;border-radius:10px;padding:18px;text-align:center;font-weight:700">Беларусь</div><div style="background:#fff;border-radius:10px;padding:18px;text-align:center;font-weight:700">Кыргызстан</div><div style="background:#fff;border-radius:10px;padding:18px;text-align:center;font-weight:700">Индия</div><div style="background:#fff;border-radius:10px;padding:18px;text-align:center;font-weight:700">Франция</div><div style="background:#fff;border-radius:10px;padding:18px;text-align:center;font-weight:700">Венгрия</div><div style="background:#fff;border-radius:10px;padding:18px;text-align:center;font-weight:700">Румыния и др.</div>
+<sc-for list="{{ geo }}" as="g" hint-placeholder-count="10"><div style="{{g.st}}">{{g.t}}</div></sc-for>
 </div>
 </div>
 </section>
 
 <section>
 <div class="wrap" style="padding-top:88px;padding-bottom:88px">
-<h2 style="font-size:36px;font-weight:800;margin:0 0 40px;text-align:center">Преимущества</h2>
+<h2 class="h2" style="margin-bottom:40px">{{ad.whyTitle}}</h2>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:24px">
-<div style="background:#fff;border-radius:12px;padding:32px 28px;border-bottom:4px solid #02a68e;box-shadow:0 2px 10px rgba(0,0,0,.05)"><h3 style="font-size:19px;margin:0 0 10px;font-weight:700">Высокий трафик</h3><p style="margin:0;color:#4b635d;line-height:1.6">Объявления увидят тысячи потенциальных клиентов.</p></div>
-<div style="background:#fff;border-radius:12px;padding:32px 28px;border-bottom:4px solid #02a68e;box-shadow:0 2px 10px rgba(0,0,0,.05)"><h3 style="font-size:19px;margin:0 0 10px;font-weight:700">Точная целевая аудитория</h3><p style="margin:0;color:#4b635d;line-height:1.6">Бизнес-сегмент с высокой покупательской способностью.</p></div>
-<div style="background:#fff;border-radius:12px;padding:32px 28px;border-bottom:4px solid #02a68e;box-shadow:0 2px 10px rgba(0,0,0,.05)"><h3 style="font-size:19px;margin:0 0 10px;font-weight:700">Гибкие условия</h3><p style="margin:0;color:#4b635d;line-height:1.6">Выбор формата и сроков размещения.</p></div>
+<sc-for list="{{ ad.why }}" as="w" hint-placeholder-count="3"><div style="background:#fff;border-radius:12px;padding:32px 28px;border-bottom:4px solid #02a68e;box-shadow:0 2px 10px rgba(0,0,0,.05)"><h3 style="font-size:19px;margin:0 0 10px;font-weight:700">{{w.t}}</h3><p style="margin:0;color:#4b635d;line-height:1.6">{{w.d}}</p></div></sc-for>
 </div>
+<p style="text-align:center;color:#4b635d;margin:32px auto 0;max-width:760px;line-height:1.6">{{ad.whyDesc}}</p>
 </div>
 </section>
 
@@ -91,40 +97,47 @@ a{color:#027a69;text-decoration:none}a:hover{color:#015548}
 <form style="display:grid;gap:14px">
 <label style="display:grid;gap:6px;font-size:13px;font-weight:600">Компания<input class="inp" type="text" placeholder="Название компании"></label>
 <label style="display:grid;gap:6px;font-size:13px;font-weight:600">Телефон<input class="inp" type="tel" placeholder="+7 (___) ___-__-__"></label>
-<label style="display:grid;gap:6px;font-size:13px;font-weight:600">Рекламное место<select class="inp"><option>Главная страница</option><option>Посреди списка тендеров</option><option>Под фильтром объявлений</option></select></label>
-<button type="button" style="background:#02a68e;color:#fff;border:0;padding:16px;border-radius:6px;font:inherit;font-weight:700;font-size:16px;cursor:pointer">Отправить заявку</button>
+<label style="display:grid;gap:6px;font-size:13px;font-weight:600">Рекламное место<select class="inp"><sc-for list="{{ ad.slots }}" as="s" hint-placeholder-count="3"><option>{{s.t}}</option></sc-for></select></label>
+<button type="button" class="btn" style="border:0;font:inherit;font-weight:700;font-size:16px;cursor:pointer;padding:16px">Отправить заявку</button>
+<div style="font-size:12px;color:#4b635d">Демо: форма не отправляет данные. Напишите нам на <a href="mailto:{{ad.email}}">{{ad.email}}</a>.</div>
 </form>
 </div>
 <div style="flex:1 1 360px;min-width:0;display:grid;gap:18px;align-content:start;font-size:16px">
-<div><div style="font-weight:700">E-mail</div><a href="mailto:consulting@mitwork.kz">consulting@mitwork.kz</a></div>
-<div><div style="font-weight:700">Телефоны</div><div>+7 701 081 37 87</div><div>+7 708 425 39 49</div><div>+7 701 034 77 14</div></div>
+<div><div style="font-weight:700">{{ad.contactTitle}}</div><a href="mailto:{{ad.email}}">{{ad.email}}</a></div>
+<div><div style="font-weight:700">Телефоны</div><sc-for list="{{ adPhones }}" as="p" hint-placeholder-count="3"><div><a href="{{p.h}}" style="color:#1c2b28">{{p.t}}</a></div></sc-for></div>
 </div>
 </div>
 </section>
+
 <footer style="background:#e3ebe9">
-<div class="wrap" style="display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center;padding-top:28px;padding-bottom:28px;font-size:14px;color:#3b4f4a">
-<span style="font-weight:800;color:#1c2b28">MITWORK</span><span>ЕЭП · E-DOC · GetContract</span><span>© ТОО «MITWORK», 2015–2026</span><span>LinkedIn · Instagram · Facebook</span>
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:16px 24px;justify-content:space-between;align-items:center;padding-top:28px;padding-bottom:28px;font-size:14px;color:#3b4f4a">
+<span style="font-weight:800;color:#1c2b28">MITWORK</span>
+<span style="display:flex;gap:14px;flex-wrap:wrap"><sc-for list="{{ portals }}" as="p" hint-placeholder-count="3"><a href="{{p.url}}" target="_blank" rel="noopener" style="color:#3b4f4a">{{p.name}}</a></sc-for></span>
+<span>© {{company.legal}}, {{company.since}}–{{year}}. Все права защищены</span>
+<span style="display:flex;gap:14px;flex-wrap:wrap"><sc-for list="{{ social }}" as="s" hint-placeholder-count="4"><a href="{{s.h}}" target="_blank" rel="noopener" style="color:#3b4f4a">{{s.t}}</a></sc-for></span>
 </div>
-</footer></div></script>
+</footer>
+</div>
+</script>
 <script type="text/x-dc" id="dc-logic">class Component extends DCLogic {
-  constructor(p) { super(p); this.state = { tab: 0 }; }
+  constructor(p) { super(p); this.state = { tab: 0, slot: 0 }; }
   renderVals() {
-    const line = 'height:10px;background:#dfe8e5;border-radius:4px';
-    const short = 'height:10px;background:#dfe8e5;border-radius:4px;width:60%';
-    const filt = 'height:36px;border:2px dashed #9fbfb7;border-radius:6px';
-    const big = 'height:90px;background:#02a68e;border-radius:8px';
-    const ban = 'height:48px;background:#02a68e;border-radius:8px';
-    const P = [
-      { name: 'Главная страница', title: 'Главная страница', d: 'Максимальный охват: баннер виден сразу при входе на портал.', blocks: [short, big, line, line, short] },
-      { name: 'Список закупок', title: 'Посреди списка тендеров', d: 'Место посреди списка актуальных закупок попадает в поле зрения при прокрутке.', blocks: [line, line, ban, line, line] },
-      { name: 'Под фильтром', title: 'Под фильтром объявлений', d: 'Прямо под фильтром на странице актуальных закупок: первое, что видит закупщик после настройки поиска.', blocks: [filt, ban, line, line, short] }
-    ];
+    const v = window.mwVals({ on: 'color:#027a69;border-bottom:2px solid #02a68e', off: 'color:#1c2b28', blocks: {
+      line: 'height:10px;background:#dfe8e5;border-radius:4px', short: 'height:10px;background:#dfe8e5;border-radius:4px;width:60%',
+      filt: 'height:36px;border:2px dashed #9fbfb7;border-radius:6px', big: 'height:90px;background:#02a68e;border-radius:8px', ban: 'height:48px;background:#02a68e;border-radius:8px' },
+      plain: 'flex:1 1 240px;border:1px solid #e3ebe9;border-radius:12px;padding:28px;background:#fff', hot: 'flex:1 1 240px;border:2px solid #02a68e;border-radius:12px;padding:27px;background:#eef7f5',
+      tariffPlain: 'background:#fff;border-radius:12px;padding:28px 24px;border:1px solid #e3ebe9', tariffHot: 'background:#fff;border-radius:12px;padding:28px 24px;border:2px solid #02a68e;box-shadow:0 6px 20px rgba(2,166,142,.15)',
+      geoFirst: 'background:#fff;border-radius:10px;padding:18px;text-align:center;font-weight:700;border-bottom:3px solid #02a68e', geoRest: 'background:#fff;border-radius:10px;padding:18px;text-align:center;font-weight:700' });
     const on = 'background:none;border:0;border-bottom:3px solid #02a68e;margin-bottom:-2px;padding:14px 26px;font:inherit;font-weight:700;font-size:16px;color:#027a69;cursor:pointer;min-height:44px';
     const off = 'background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-2px;padding:14px 26px;font:inherit;font-weight:600;font-size:16px;color:#4b635d;cursor:pointer;min-height:44px';
-    return {
-      cur: P[this.state.tab],
-      tabs: P.map((p, i) => ({ name: p.name, st: i === this.state.tab ? on : off, pick: () => this.setState({ tab: i }) }))
-    };
+    const i = this.state.tab, j = this.state.slot;
+    return Object.assign(v, {
+      cur: v.portals[i],
+      tabs: v.portals.map((p, k) => ({ name: p.name, st: k === i ? on : off, pick: () => this.setState({ tab: k }) })),
+      slot: v.ad.slots[j],
+      slotTabs: v.ad.slots.map((s, k) => ({ name: s.t, st: k === j ? on : off, pick: () => this.setState({ slot: k }) })),
+      noop: (e) => { e.preventDefault(); }
+    });
   }
 }
 </script>
