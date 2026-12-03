@@ -19,3 +19,5 @@
   #dc-root .wrap>*{min-width:0 !important;max-width:100%}
   #dc-root .wrap>div[style*="flex:"]{flex-basis:100% !important}
 }
+/* T1: карточка поверх иллюстрации не выходит к краю, когда первый экран складывается в колонку. */
+@media(max-width:1100px){#dc-root [style*="left:-24px"]{left:16px !important;max-width:calc(100% - 32px);box-sizing:border-box}}
