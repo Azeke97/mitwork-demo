@@ -16,12 +16,15 @@ a{color:#19d3a2;text-decoration:none}a:hover{color:#7cf0cf}
 section[id]{scroll-margin-top:72px}
 </style>
 <style>html{scroll-behavior:smooth}body{overflow-x:hidden}#dc-root a{text-decoration:none}.demo-bar{position:fixed;right:16px;bottom:16px;z-index:99;display:flex;gap:8px;font:600 13px system-ui,sans-serif}.demo-bar a{background:#111;color:#fff !important;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.2)}</style>
+<style>:root{--dd-bg:#101715;--dd-line:1px solid #22302b;--dd-r:0;--dd-ink:#e8efe9;--dd-sh:none}</style>
+<link rel="stylesheet" href="../../assets/site.css">
 </head>
 <body>
 <div id="dc-root"></div>
 <nav class="demo-bar" aria-label="Демо"><a href="../../index.html">← Все дизайны</a></nav>
-<script>window.DC_BASE="";window.DC_PAGE="index";</script>
+<script>window.DC_BASE="";window.DC_PATH="";</script>
 <script src="../../assets/content.js"></script>
+<script src="../../assets/pages.js"></script>
 <script src="../../assets/base.js"></script>
 <script type="text/x-template" id="dc-tpl">
 <div style="font-family:Onest,system-ui,sans-serif;color:#e8efe9;background:#0b0f0e;min-height:900px">
@@ -33,11 +36,10 @@ section[id]{scroll-margin-top:72px}
 <span class="disp" style="font-weight:600;font-size:15px;letter-spacing:.08em">MITWORK</span>
 </a>
 <nav aria-label="Основное меню" style="display:flex;gap:22px;font-size:14px;flex:1;flex-wrap:wrap">
-<sc-for list="{{ nav }}" as="n" hint-placeholder-count="8"><a href="{{n.h}}" style="{{n.st}}">{{n.t}}</a></sc-for>
-<a href="{{vacancies}}" target="_blank" rel="noopener" style="color:#8fa39a">Вакансии ↗</a>
+<sc-for list="{{ nav }}" as="n"><span class="dd"><a href="{{n.h}}" style="{{n.st}}">{{n.t}}</a><sc-if value="{{ n.has }}"><span class="dd-menu"><sc-for list="{{ n.kids }}" as="k"><a href="{{k.h}}">{{k.t}}</a></sc-for></span></sc-if></span></sc-for>
 </nav>
 <span class="mono" style="font-size:12px;color:#8fa39a"><span style="color:#e8efe9">РУС</span> / ҚАЗ</span>
-<a href="{{base}}#contacts" class="mono" style="font-size:13px;border:1px solid #19d3a2;padding:10px 16px">Связаться →</a>
+<a href="{{eep.links.login}}" target="_blank" rel="noopener" class="mono" style="font-size:13px;border:1px solid #19d3a2;padding:10px 16px">Войти в ЕЭП</a>
 </div>
 <div class="wrap mono" style="display:flex;gap:28px;height:44px;align-items:center;font-size:12px;color:#8fa39a;border-top:1px solid #16201d;flex-wrap:wrap">
 <span style="color:#19d3a2">ПОРТАЛЫ/</span>
@@ -46,7 +48,6 @@ section[id]{scroll-margin-top:72px}
 <a href="mailto:{{support}}" style="color:#8fa39a">техподдержка: {{support}}</a>
 </div>
 </header>
-
 <section class="grid-bg" style="border-bottom:1px solid #22302b">
 <div class="wrap" style="display:flex;flex-wrap:wrap;gap:48px;padding-top:72px;padding-bottom:88px;align-items:flex-start">
 <div style="flex:999 1 560px;min-width:0">
@@ -105,7 +106,7 @@ section[id]{scroll-margin-top:72px}
 <div style="display:flex;gap:24px;padding:28px 0;border-bottom:1px solid #22302b;flex-wrap:wrap;align-items:flex-start">
 <span class="mono" style="color:#5f736a;flex:0 0 40px;padding-top:4px">{{p.n}}</span>
 <div style="flex:1 1 320px;min-width:0"><h3 class="disp" style="font-size:22px;margin:0 0 8px;font-weight:600">{{p.full}}</h3><p style="margin:0;color:#b5c4bd;line-height:1.6">{{p.short}}</p></div>
-<div style="display:flex;gap:10px;flex-wrap:wrap"><sc-if value="{{ p.isEep }}" hint-placeholder-val="{{ false }}"><a href="{{eepPage}}" class="mono" style="font-size:13px;border:1px solid #3a4a44;color:#e8efe9;padding:10px 16px;white-space:nowrap">О портале</a></sc-if><a href="{{p.url}}" target="_blank" rel="noopener" class="mono" style="font-size:13px;border:1px solid #19d3a2;padding:10px 16px;white-space:nowrap">{{p.cta}} ↗</a></div>
+<div style="display:flex;gap:10px;flex-wrap:wrap"><sc-if value="{{ p.isEep }}" hint-placeholder-val="{{ false }}"><a href="{{p.more}}" class="mono" style="font-size:13px;border:1px solid #3a4a44;color:#e8efe9;padding:10px 16px;white-space:nowrap">О портале</a></sc-if><a href="{{p.url}}" target="_blank" rel="noopener" class="mono" style="font-size:13px;border:1px solid #19d3a2;padding:10px 16px;white-space:nowrap">{{p.cta}} ↗</a></div>
 </div>
 </sc-for>
 </div>
@@ -122,36 +123,9 @@ section[id]{scroll-margin-top:72px}
 </div>
 </section>
 
-<section id="projects">
-<div class="wrap" style="padding-top:56px;padding-bottom:112px">
-<div class="mono" style="font-size:12px;color:#19d3a2;margin-bottom:20px">// проекты «под ключ»</div>
-<h2 class="disp" style="font-size:40px;font-weight:600;margin:0 0 48px">Собственные порталы закупок для крупных заказчиков</h2>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:16px">
-<sc-for list="{{ projects }}" as="p" hint-placeholder-count="3">
-<div style="border:1px solid #22302b;padding:32px;background:#0b0f0e;display:flex;flex-direction:column;gap:16px">
-<div class="mono" style="display:flex;justify-content:space-between;font-size:12px;color:#8fa39a"><span>{{p.y}}</span><span style="color:#ffd525">{{p.tag}}</span></div>
-<h3 class="disp" style="font-size:20px;margin:0;font-weight:600;line-height:1.3">{{p.t}}</h3>
-<sc-for list="{{ p.items }}" as="i" hint-placeholder-count="3"><div style="display:flex;gap:12px;font-size:14px;line-height:1.55;color:#b5c4bd"><span style="color:#19d3a2">—</span><span>{{i}}</span></div></sc-for>
-</div>
-</sc-for>
-</div>
-</div>
-</section>
-
-<section id="feedback" style="background:#101715;border-top:1px solid #22302b;border-bottom:1px solid #22302b">
-<div class="wrap" style="padding-top:96px;padding-bottom:96px">
-<div class="mono" style="font-size:12px;color:#19d3a2;margin-bottom:20px">// отзывы клиентов</div>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:16px">
-<sc-for list="{{ reviews }}" as="r" hint-placeholder-count="6">
-<div style="border:1px solid #22302b;padding:28px;background:#0b0f0e"><p style="margin:0;font-size:16px;line-height:1.6;color:#e8efe9">«{{r.q}}»</p><div class="mono" style="font-size:12px;color:#ffd525;margin-top:18px">{{r.who}}</div></div>
-</sc-for>
-</div>
-</div>
-</section>
-
 <section id="news" style="border-bottom:1px solid #22302b">
 <div class="wrap" style="padding-top:96px;padding-bottom:96px">
-<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:40px"><h2 class="disp" style="font-size:36px;font-weight:600;margin:0">Новости</h2><span class="mono" style="font-size:12px;color:#8fa39a">раздел обновляется из админ-панели</span></div>
+<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:40px"><h2 class="disp" style="font-size:36px;font-weight:600;margin:0">Новости</h2><span class="mono" style="font-size:12px;color:#8fa39a">раздел обновляется через редактор сайта</span></div>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:24px">
 <sc-for list="{{ news }}" as="n" hint-placeholder-count="3">
 <article style="border:1px solid #22302b;padding:28px;color:#e8efe9">
@@ -179,7 +153,7 @@ section[id]{scroll-margin-top:72px}
 <footer style="border-top:1px solid #22302b">
 <div class="wrap mono" style="display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;padding-top:40px;padding-bottom:40px;font-size:13px;color:#8fa39a">
 <span>© {{company.legal}}, {{company.since}}–{{year}}. Все права защищены</span>
-<span style="display:flex;gap:16px;flex-wrap:wrap"><sc-for list="{{ portals }}" as="p" hint-placeholder-count="3"><a href="{{p.url}}" target="_blank" rel="noopener" style="color:#8fa39a">{{p.name}}</a></sc-for></span>
+<span style="display:flex;gap:16px;flex-wrap:wrap"><sc-for list="{{ portals }}" as="p" hint-placeholder-count="3"><a href="{{p.url}}" target="_blank" rel="noopener" style="color:#8fa39a">{{p.name}}</a></sc-for><sc-for list="{{ footLinks }}" as="l"><a href="{{l.h}}" target="{{l.tg}}" rel="noopener" style="color:#8fa39a">{{l.t}}</a></sc-for></span>
 <span style="display:flex;gap:16px;flex-wrap:wrap"><sc-for list="{{ social }}" as="s" hint-placeholder-count="4"><a href="{{s.h}}" target="_blank" rel="noopener" style="color:#8fa39a">{{s.t}}</a></sc-for></span>
 </div>
 </footer>

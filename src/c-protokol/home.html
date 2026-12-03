@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C · Протокол — MITWORK</title>
+<meta name="description" content="MITWORK — казахстанская IT-компания по разработке электронных систем для бизнеса. Евразийский электронный портал закупок, E-Doc, GetContract.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,800&amp;family=Manrope:wght@400;600;700&amp;family=PT+Mono&amp;display=swap">
+<style>
+body{margin:0;background:#f3f1ea}
+a{color:#00705f;text-decoration:none}a:hover{color:#004c40}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.serif{font-family:Literata,Georgia,serif}
+.mono{font-family:'PT Mono',ui-monospace,monospace}
+.clause{display:flex;flex-wrap:wrap;gap:24px 40px;padding:36px 0;border-top:1px solid #cfcabb}
+.h2{font-family:Literata,Georgia,serif;font-size:40px;margin:0 0 8px;font-weight:600}
+section[id]{scroll-margin-top:70px}
+</style>
+<style>html{scroll-behavior:smooth}body{overflow-x:hidden}#dc-root a{text-decoration:none}.demo-bar{position:fixed;right:16px;bottom:16px;z-index:99;display:flex;gap:8px;font:600 13px system-ui,sans-serif}.demo-bar a{background:#111;color:#fff !important;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.2)}</style>
+</head>
+<body>
+<div id="dc-root"></div>
+<nav class="demo-bar" aria-label="Демо"><a href="../../index.html">← Все дизайны</a></nav>
+<script>window.DC_BASE="";window.DC_PAGE="index";</script>
+<script src="../../assets/content.js"></script>
+<script src="../../assets/base.js"></script>
+<script type="text/x-template" id="dc-tpl">
+<div style="font-family:Manrope,system-ui,sans-serif;color:#1a1d1c;background:#f3f1ea">
+
+<header style="border-bottom:2px solid #1a1d1c;position:sticky;top:0;background:#f3f1ea;z-index:20">
+<div class="wrap" style="display:flex;align-items:center;gap:24px;height:68px;flex-wrap:wrap">
+<a href="{{base}}" style="display:flex;align-items:center;gap:10px;color:#1a1d1c;font-weight:700;letter-spacing:.06em"><span style="width:28px;height:28px;background:#ffd525;border:2px solid #1a1d1c;box-sizing:border-box"></span>MITWORK</a>
+<nav aria-label="Основное меню" style="display:flex;gap:20px;font-size:14px;flex:1;flex-wrap:wrap">
+<sc-for list="{{ nav }}" as="n" hint-placeholder-count="8"><a href="{{n.h}}" style="{{n.st}}">{{n.t}}</a></sc-for>
+<a href="{{vacancies}}" target="_blank" rel="noopener" style="color:#4d524f">Вакансии ↗</a>
+</nav>
+<span class="mono" style="font-size:12px;color:#4d524f"><b style="color:#1a1d1c">РУС</b> / ҚАЗ</span>
+<a href="{{base}}#contacts" style="background:#1a1d1c;color:#f3f1ea;padding:12px 18px;font-size:14px;font-weight:600">Связаться</a>
+</div>
+</header>
+
+<section>
+<div class="wrap" style="padding-top:56px">
+<div class="mono" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:#4d524f"><span>MITWORK / ЭЛЕКТРОННЫЕ СИСТЕМЫ ДЛЯ БИЗНЕСА</span><span>С {{company.since}} ГОДА · АЛМАТЫ</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:40px;align-items:flex-end;margin-top:40px">
+<h1 class="serif" style="flex:999 1 620px;margin:0;font-size:clamp(34px,7vw,84px);line-height:1;font-weight:800;letter-spacing:-.02em;text-wrap:balance">Информационные системы должны приносить пользу. Мы это <em style="font-weight:400;color:#00705f">протоколируем.</em></h1>
+<svg width="220" height="220" viewBox="0 0 220 220" role="img" aria-label="Печать: MITWORK — официальный оператор закупок квазигосударственного сектора" style="flex:0 0 auto;transform:rotate(-12deg)">
+<defs><path id="ring" d="M110,110 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"></path></defs>
+<circle cx="110" cy="110" r="104" fill="none" stroke="#00705f" stroke-width="3"></circle>
+<circle cx="110" cy="110" r="64" fill="none" stroke="#00705f" stroke-width="1.5"></circle>
+<text fill="#00705f" font-family="PT Mono, monospace" font-size="13" letter-spacing="2"><textPath href="#ring">ОФИЦИАЛЬНЫЙ ОПЕРАТОР · ЗАКУПКИ КВАЗИГОССЕКТОРА · </textPath></text>
+<text x="110" y="106" text-anchor="middle" fill="#00705f" font-family="Literata, serif" font-weight="800" font-size="30">MW</text>
+<text x="110" y="130" text-anchor="middle" fill="#00705f" font-family="PT Mono, monospace" font-size="11">MITWORK</text>
+</svg>
+</div>
+<p style="font-size:21px;line-height:1.55;max-width:760px;margin:36px 0 0;color:#333">{{company.desc}}</p>
+<div style="display:flex;gap:14px;margin-top:40px;flex-wrap:wrap">
+<a href="#contacts" style="background:#00705f;color:#fff;padding:18px 28px;font-weight:700;font-size:16px">Стать клиентом MITWORK</a>
+<a href="#portals" style="border:2px solid #1a1d1c;color:#1a1d1c;padding:16px 26px;font-weight:700;font-size:16px">Наши порталы</a>
+</div>
+</div>
+</section>
+
+<section id="services">
+<div class="wrap" style="padding-top:96px">
+<h2 class="h2">Раздел 1. Услуги</h2>
+<p style="font-size:17px;color:#4d524f;margin:0">{{company.promise}}</p>
+<sc-for list="{{ services }}" as="c" hint-placeholder-count="4">
+<div class="clause">
+<div class="mono" style="flex:0 0 72px;font-size:15px;color:#00705f;padding-top:6px">§ 1.{{c.i}}</div>
+<div style="flex:1 1 440px;min-width:0"><h3 class="serif" style="font-size:28px;font-weight:600;margin:0 0 10px;line-height:1.25">{{c.t}}</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#333">{{c.d}}</p></div>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section style="background:#1a1d1c;color:#f3f1ea;margin-top:96px">
+<div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));padding-top:64px;padding-bottom:64px;gap:32px">
+<div><div class="serif" style="font-size:64px;font-weight:800;color:#ffd525;line-height:1">2015</div><div class="mono" style="font-size:13px;margin-top:12px;color:#c9c6bc">год основания компании</div></div>
+<div><div class="serif" style="font-size:64px;font-weight:800;line-height:1">3</div><div class="mono" style="font-size:13px;margin-top:12px;color:#c9c6bc">собственных портала</div></div>
+<div><div class="serif" style="font-size:64px;font-weight:800;line-height:1">700</div><div class="mono" style="font-size:13px;margin-top:12px;color:#c9c6bc">новых закупок на ЕЭП в неделю</div></div>
+<div><div class="serif" style="font-size:64px;font-weight:800;line-height:1">40</div><div class="mono" style="font-size:13px;margin-top:12px;color:#c9c6bc">вариантов закупок</div></div>
+</div>
+</section>
+
+<section id="portals">
+<div class="wrap" style="padding-top:96px">
+<h2 class="h2">Раздел 2. Порталы</h2>
+<p style="font-size:17px;color:#4d524f;margin:0">{{company.desc2}}</p>
+<sc-for list="{{ portals }}" as="p" hint-placeholder-count="3">
+<div class="clause">
+<div class="mono" style="flex:0 0 72px;font-size:15px;color:#00705f;padding-top:6px">§ 2.{{p.i}}</div>
+<div style="flex:1 1 440px;min-width:0"><h3 class="serif" style="font-size:28px;font-weight:600;margin:0 0 10px;line-height:1.25">{{p.full}}</h3><p style="margin:0 0 14px;font-size:17px;line-height:1.6;color:#333">{{p.desc}}</p>
+<sc-for list="{{ p.items }}" as="i" hint-placeholder-count="4"><div style="font-size:15px;line-height:1.55;color:#333;padding:4px 0">— {{i}}</div></sc-for>
+<div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:16px"><a href="{{p.url}}" target="_blank" rel="noopener" style="background:#1a1d1c;color:#f3f1ea;padding:12px 18px;font-weight:600;font-size:14px">{{p.cta}} ↗</a><sc-if value="{{ p.isEep }}" hint-placeholder-val="{{ false }}"><a href="{{eepPage}}" style="border:2px solid #1a1d1c;color:#1a1d1c;padding:10px 16px;font-weight:600;font-size:14px">О портале</a></sc-if></div></div>
+<div class="mono" style="flex:0 1 220px;font-size:12px;line-height:1.6;color:#5c615e;border-left:1px solid #cfcabb;padding-left:16px">{{p.host}}<br>{{p.short}}</div>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section id="clients">
+<div class="wrap" style="padding-top:96px">
+<h2 class="h2">Раздел 3. Клиенты</h2>
+<p style="font-size:17px;color:#4d524f;margin:0 0 28px">{{clientsNote}}</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:0 40px">
+<sc-for list="{{ clients }}" as="c" hint-placeholder-count="12"><div style="padding:14px 0;border-top:1px solid #cfcabb;font-size:16px;font-weight:600">{{c}}</div></sc-for>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<div class="wrap" style="padding-top:96px">
+<h2 class="h2">Приложение 1. Проекты «под ключ»</h2>
+<div style="overflow-x:auto;margin-top:28px">
+<table style="width:100%;min-width:760px;border-collapse:collapse;font-size:16px">
+<thead><tr class="mono" style="font-size:12px;color:#4d524f;text-align:left"><th style="padding:14px 12px 14px 0;border-bottom:2px solid #1a1d1c;font-weight:400">ПЕРИОД</th><th style="padding:14px 12px;border-bottom:2px solid #1a1d1c;font-weight:400">ПРОЕКТ</th><th style="padding:14px 0 14px 12px;border-bottom:2px solid #1a1d1c;font-weight:400">ЧТО СДЕЛАНО</th></tr></thead>
+<tbody>
+<sc-for list="{{ projects }}" as="p" hint-placeholder-count="3">
+<tr><td class="mono" style="padding:20px 12px 20px 0;border-bottom:1px solid #cfcabb;vertical-align:top;white-space:nowrap">{{p.y}}</td><td class="serif" style="padding:20px 12px;border-bottom:1px solid #cfcabb;font-size:20px;font-weight:600;vertical-align:top;min-width:240px">{{p.t}}</td><td style="padding:20px 0 20px 12px;border-bottom:1px solid #cfcabb;color:#333;vertical-align:top"><sc-for list="{{ p.items }}" as="i" hint-placeholder-count="3"><div style="padding:3px 0;line-height:1.5">— {{i}}</div></sc-for></td></tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section id="feedback">
+<div class="wrap" style="padding-top:96px">
+<h2 class="h2">Приложение 2. Отзывы клиентов</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:20px;margin-top:28px">
+<sc-for list="{{ reviews }}" as="r" hint-placeholder-count="6">
+<div style="border:2px solid #1a1d1c;padding:28px"><p class="serif" style="margin:0;font-size:17px;line-height:1.55">«{{r.q}}»</p><div class="mono" style="font-size:12px;color:#00705f;margin-top:16px">{{r.who}}</div></div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section id="news">
+<div class="wrap" style="padding-top:96px;padding-bottom:96px">
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap"><h2 class="h2">Журнал. Новости</h2><span class="mono" style="font-size:12px;color:#4d524f">раздел обновляется из админ-панели</span></div>
+<div style="margin-top:24px">
+<sc-for list="{{ news }}" as="n" hint-placeholder-count="3">
+<article style="display:flex;flex-wrap:wrap;gap:12px 40px;padding:22px 0;border-top:1px solid #cfcabb">
+<span class="mono" style="flex:0 0 140px;font-size:14px;color:#4d524f">{{n.d}}</span>
+<span class="mono" style="flex:0 0 120px;font-size:12px;color:#00705f;padding-top:2px">{{n.tag}}</span>
+<div style="flex:1 1 400px"><h3 class="serif" style="font-size:21px;font-weight:600;margin:0;line-height:1.35">{{n.t}}</h3><p style="margin:8px 0 0;color:#333;font-size:15px;line-height:1.55">{{n.x}}</p></div>
+</article>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section id="contacts" style="border-top:2px solid #1a1d1c">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start;justify-content:space-between;padding-top:72px;padding-bottom:72px">
+<div style="flex:1 1 480px"><h2 class="serif" style="font-size:52px;margin:0;font-weight:800;line-height:1.05">Стать клиентом MITWORK</h2><p style="font-size:18px;color:#333;margin:16px 0 0">Ответим на вопросы, расскажем об условиях, сделаем индивидуальное предложение.</p></div>
+<div class="mono" style="flex:0 1 420px;display:grid;gap:12px;font-size:15px">
+<div><div style="font-size:11px;color:#4d524f">ЭЛ. АДРЕС</div><a href="mailto:{{company.email}}">{{company.email}}</a></div>
+<div><div style="font-size:11px;color:#4d524f">ТЕЛЕФОН</div><a href="{{company.phoneHref}}">{{company.phone}}</a> · <a href="{{company.whatsapp}}" target="_blank" rel="noopener">WhatsApp</a></div>
+<div><div style="font-size:11px;color:#4d524f">ТЕХПОДДЕРЖКА</div><a href="mailto:{{support}}">{{support}}</a> · {{company.supportPhone}} ({{company.supportPhoneNote}})</div>
+<div><div style="font-size:11px;color:#4d524f">АДРЕС</div>{{company.address}}</div>
+<div style="border-bottom:2px solid #1a1d1c;height:40px"></div><div style="font-size:11px;color:#4d524f;margin-top:-8px">подпись заказчика</div>
+</div>
+</div>
+</section>
+
+<footer style="background:#1a1d1c;color:#c9c6bc">
+<div class="wrap mono" style="display:flex;flex-wrap:wrap;gap:16px 24px;justify-content:space-between;padding-top:32px;padding-bottom:32px;font-size:13px">
+<span>© {{company.legal}}, {{company.since}}–{{year}}. Все права защищены</span>
+<span style="display:flex;gap:14px;flex-wrap:wrap"><sc-for list="{{ portals }}" as="p" hint-placeholder-count="3"><a href="{{p.url}}" target="_blank" rel="noopener" style="color:#c9c6bc">{{p.name}}</a></sc-for></span>
+<span style="display:flex;gap:14px;flex-wrap:wrap"><sc-for list="{{ social }}" as="s" hint-placeholder-count="4"><a href="{{s.h}}" target="_blank" rel="noopener" style="color:#c9c6bc">{{s.t}}</a></sc-for></span>
+</div>
+</footer>
+</div>
+</script>
+<script type="text/x-dc" id="dc-logic">class Component extends DCLogic {
+  renderVals() {
+    const v = window.mwVals({ on: 'color:#1a1d1c;font-weight:700', off: 'color:#4d524f', blocks: {
+      line: 'height:6px;background:#cfcabb', short: 'height:8px;background:#cfcabb;width:40%',
+      filt: 'height:16px;border:1px dashed #1a1d1c', big: 'height:52px;background:#00705f', ban: 'height:28px;background:#00705f' },
+      plain: 'flex:1 1 240px;border:2px solid #1a1d1c;padding:28px', hot: 'flex:1 1 240px;border:2px solid #00705f;background:#e3efe9;padding:28px', tariffHot: 'background:#fff6c9', tariffPlain: '',
+      whyBoxes: ['border:2px solid #1a1d1c;padding:28px', 'border:2px solid #1a1d1c;padding:28px', 'border:2px solid #00705f;background:#e3efe9;padding:28px'] });
+    return Object.assign(v, {
+      services: v.services.map((s, i) => Object.assign({}, s, { i: i + 1 })),
+      portals: v.portals.map((p, i) => Object.assign({}, p, { i: i + 1 }))
+    });
+  }
+}
+</script>
+<script src="../../assets/dc-runtime.js"></script>
+</body>
+</html>

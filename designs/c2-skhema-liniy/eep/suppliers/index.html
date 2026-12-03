@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Поставщикам — C2 · Схема линий — MITWORK</title>
+<meta name="description" content="Поставщики подают на портале заявки, участвуют в электронных конкурсах и реализуют товары и услуги крупным компаниям и холдингам. Закупки проходят прозрачно: система не допускает к конкурсу демпинговые предложения, а все протоколы итогов публикуются в свободном доступе.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700;800&amp;family=JetBrains+Mono:wght@500&amp;display=swap">
+<style>
+body{margin:0;background:#fbfbf8}
+a{color:#1a1c22;text-decoration:none}a:hover{color:#00a37e}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+.dot{width:22px;height:22px;border-radius:50%;background:#fff;box-sizing:border-box;flex:0 0 auto}
+.pill{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:6px 14px;font-weight:700;font-size:13px;color:#fff}
+.card{background:#fff;border:1px solid #e4e4dc;border-radius:28px;padding:32px}
+section[id]{scroll-margin-top:74px}
+</style>
+<style>html{scroll-behavior:smooth}body{overflow-x:hidden}#dc-root a{text-decoration:none}.demo-bar{position:fixed;right:16px;bottom:16px;z-index:99;display:flex;gap:8px;font:600 13px system-ui,sans-serif}.demo-bar a{background:#111;color:#fff !important;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.2)}</style>
+<style>:root{--dd-bg:#fff;--dd-line:1px solid #e4e4dc;--dd-r:20px;--dd-ink:#1a1c22;--dd-sh:0 10px 28px rgba(26,28,34,.1)}</style>
+<link rel="stylesheet" href="../../../../assets/site.css">
+</head>
+<body>
+<div id="dc-root"></div>
+<nav class="demo-bar" aria-label="Демо"><a href="../../../../index.html">← Все дизайны</a></nav>
+<script>window.DC_BASE="../../";window.DC_PATH="eep/suppliers/";</script>
+<script src="../../../../assets/content.js"></script>
+<script src="../../../../assets/pages.js"></script>
+<script src="../../../../assets/base.js"></script>
+<script type="text/x-template" id="dc-tpl">
+<div style="font-family:Onest,system-ui,sans-serif;color:#1a1c22;background:#fbfbf8">
+
+<header style="border-bottom:1px solid #e4e4dc;position:sticky;top:0;background:#fbfbf8;z-index:20">
+<div class="wrap" style="display:flex;align-items:center;gap:24px;height:72px;flex-wrap:wrap">
+<a href="{{base}}" style="display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.04em"><span style="width:30px;height:30px;border-radius:50%;border:6px solid #ffd525;box-sizing:border-box"></span>MITWORK</a>
+<nav aria-label="Основное меню" style="display:flex;gap:20px;font-size:15px;flex:1;flex-wrap:wrap;font-weight:500">
+<sc-for list="{{ nav }}" as="n"><span class="dd"><a href="{{n.h}}" style="{{n.st}}">{{n.t}}</a><sc-if value="{{ n.has }}"><span class="dd-menu"><sc-for list="{{ n.kids }}" as="k"><a href="{{k.h}}">{{k.t}}</a></sc-for></span></sc-if></span></sc-for>
+</nav>
+<span class="mono" style="font-size:13px;color:#62646c"><b style="color:#1a1c22">РУС</b> · ҚАЗ</span>
+<a href="{{eep.links.login}}" target="_blank" rel="noopener" style="background:#1a1c22;color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;font-size:14px">Войти в ЕЭП</a>
+</div>
+</header>
+<nav class="subnav" aria-label="Раздел ЕЭП"><div class="wrap"><sc-for list="{{ subnav }}" as="n"><a href="{{n.h}}" target="{{n.tg}}" rel="noopener" style="{{n.st}}">{{n.t}}</a></sc-for></div></nav>
+<section>
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:40px;padding-top:72px;padding-bottom:80px;align-items:center">
+<div style="flex:1 1 520px;min-width:0">
+<div class="mono" style="font-size:13px;color:#62646c;margin-bottom:16px"><a href="{{base}}">Главная</a> / {{pg.crumb}}</div>
+<span class="pill" style="background:#00a37e">{{pg.kick}}</span>
+<h1 style="font-size:clamp(34px,7vw,60px);line-height:1.02;margin:24px 0 0;font-weight:800;letter-spacing:-.03em">{{pg.title}}</h1>
+<p style="font-size:19px;line-height:1.55;max-width:560px;margin:24px 0 0;color:#3f424b">{{pg.lead}}</p>
+<div style="display:flex;gap:12px;margin-top:36px;flex-wrap:wrap"><a href="{{pg.b1.h}}" target="{{pg.b1.tg}}" rel="noopener" style="background:#00a37e;color:#fff;padding:18px 28px;border-radius:999px;font-weight:700">{{pg.b1.t}}</a><a href="{{pg.b2.h}}" target="{{pg.b2.tg}}" rel="noopener" style="border:2px solid #1a1c22;padding:16px 26px;border-radius:999px;font-weight:700">{{pg.b2.t}}</a></div>
+</div>
+<div class="card" style="flex:1 1 420px;min-width:0">
+<div class="mono" style="font-size:12px;color:#62646c">СМОТРИТЕ ТАКЖЕ</div>
+<div style="border-left:6px solid #00a37e;margin:20px 0 0 8px">
+<a href="{{pg.side.0.h}}" style="display:flex;align-items:center;gap:14px;margin-left:-14px;padding:12px 0;font-weight:700"><span class="dot" style="border:5px solid #00a37e"></span>{{pg.side.0.t}} →</a>
+<a href="{{pg.side.1.h}}" style="display:flex;align-items:center;gap:14px;margin-left:-14px;padding:12px 0;font-weight:700"><span class="dot" style="border:5px solid #00a37e"></span>{{pg.side.1.t}} →</a>
+<a href="{{pg.side.2.h}}" style="display:flex;align-items:center;gap:14px;margin-left:-14px;padding:12px 0;font-weight:700"><span class="dot" style="border:5px solid #00a37e"></span>{{pg.side.2.t}} →</a>
+<a href="{{pg.side.3.h}}" style="display:flex;align-items:center;gap:14px;margin-left:-14px;padding:12px 0;font-weight:700"><span class="dot" style="border:5px solid #00a37e"></span>{{pg.side.3.t}} →</a>
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap" style="padding-top:104px">
+<h2 style="font-size:48px;margin:0 0 32px;font-weight:800;letter-spacing:-.02em">{{pg.blocks.0.t}}</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:20px">
+<sc-for list="{{ pg.blocks.0.list }}" as="t" hint-placeholder-count="4"><div style="{{t.st}}"><h3 style="font-size:22px;margin:0 0 8px;font-weight:800">{{t.t}}</h3><p style="margin:0;font-size:15px;line-height:1.6">{{t.d}}</p></div></sc-for>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap" style="padding-top:104px">
+<h2 style="font-size:48px;margin:0 0 8px;font-weight:800;letter-spacing:-.02em">{{pg.blocks.1.t}}</h2>
+<p class="mono" style="color:#62646c;font-size:13px;margin:0 0 32px">{{pg.blocks.1.note}}</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><sc-for list="{{ pg.blocks.1.list }}" as="k" hint-placeholder-count="5"><span style="border:2px solid #1a1c22;border-radius:999px;padding:14px 22px;font-weight:700;background:#fff">{{k.t}}</span></sc-for></div>
+</div>
+</section>
+
+<section>
+<div class="wrap" style="padding-top:104px;padding-bottom:104px">
+<h2 style="font-size:36px;margin:0 0 24px;font-weight:800;letter-spacing:-.02em">{{pg.blocks.2.t}}</h2>
+<sc-for list="{{ pg.blocks.2.list }}" as="d" hint-placeholder-count="6"><a href="{{d.h}}" target="{{d.tg}}" rel="noopener" style="display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-top:1px solid #e4e4dc;font-weight:700"><span>{{d.t}}</span><span style="color:#00a37e">{{d.a}}</span></a></sc-for>
+</div>
+</section>
+
+<section id="contacts" style="background:#e9f7f2">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:40px;padding-top:72px;padding-bottom:72px;align-items:center">
+<div style="flex:2 1 480px"><h2 style="font-size:44px;font-weight:800;margin:0;line-height:1.05;letter-spacing:-.02em">Остались вопросы по ЕЭП?</h2><p style="font-size:18px;color:#3f424b;margin:16px 0 0">Ответим на вопросы, расскажем об условиях, сделаем индивидуальное предложение.</p></div>
+<div style="flex:1 1 300px;display:grid;gap:8px;font-size:18px;font-weight:700"><sc-for list="{{ eep.emails }}" as="e" hint-placeholder-count="3"><a href="mailto:{{e}}">{{e}}</a></sc-for><a href="{{company.phoneHref}}">{{company.phone}}</a></div>
+</div>
+</section>
+
+<footer>
+<div class="wrap mono" style="display:flex;flex-wrap:wrap;gap:16px 24px;justify-content:space-between;padding-top:32px;padding-bottom:32px;font-size:13px;color:#3f424b">
+<span>© {{company.legal}}, {{company.since}}–{{year}}. Все права защищены</span>
+<span style="display:flex;gap:14px;flex-wrap:wrap"><sc-for list="{{ portals }}" as="p" hint-placeholder-count="3"><a href="{{p.url}}" target="_blank" rel="noopener" style="color:#3f424b">{{p.name}}</a></sc-for><sc-for list="{{ footLinks }}" as="l"><a href="{{l.h}}" target="{{l.tg}}" rel="noopener" style="color:#3f424b">{{l.t}}</a></sc-for></span>
+<span style="display:flex;gap:14px;flex-wrap:wrap"><sc-for list="{{ social }}" as="s" hint-placeholder-count="4"><a href="{{s.h}}" target="_blank" rel="noopener" style="color:#3f424b">{{s.t}}</a></sc-for></span>
+</div>
+</footer>
+</div>
+</script>
+<script type="text/x-dc" id="dc-logic">class Component extends DCLogic {
+  renderVals() {
+    const g = '#00a37e', o = '#ff7a1a', b = '#2f6bff';
+    const v = window.mwVals({ on: 'color:#00a37e;font-weight:700', off: 'color:#1a1c22', blocks: {
+      line: 'height:8px;background:#e4e4dc;border-radius:4px', short: 'height:8px;background:#e4e4dc;border-radius:4px;width:40%',
+      filt: 'height:16px;border:2px dashed #b9bdb5;border-radius:6px', big: 'height:56px;background:#00a37e;border-radius:8px', ban: 'height:30px;background:#00a37e;border-radius:8px' },
+      plain: 'background:#fff;border:1px solid #e4e4dc;border-radius:28px;padding:28px', hot: 'background:#d9f3ea;border:2px solid #00a37e;border-radius:28px;padding:27px',
+      whyBoxes: ['background:#d9f3ea;border-radius:28px;padding:32px', 'background:#ffe6d3;border-radius:28px;padding:32px', 'background:#dfe8ff;border-radius:28px;padding:32px'], cols: ['#00a37e', '#ff7a1a', '#2f6bff'] });
+    const cols = [g, o, b];
+    const tagc = { 'ЕЭП': '#00775c', 'E-Doc': '#d95f0e', 'Обучение': b };
+    return Object.assign(v, {
+      portals: v.portals.map((p, i) => Object.assign({}, p, { c: cols[i] })),
+      projects: v.projects.map((p, i) => Object.assign({}, p, { bg: ['#d9f3ea', '#ffe6d3', '#dfe8ff'][i] })),
+      reviews: v.reviews.map((r, i) => Object.assign({}, r, { c: cols[i % 3] })),
+      news: v.news.map(n => Object.assign({}, n, { c: tagc[n.tag] || '#1a1c22' }))
+    });
+  }
+}
+</script>
+<script src="../../../../assets/dc-runtime.js"></script>
+</body>
+</html>

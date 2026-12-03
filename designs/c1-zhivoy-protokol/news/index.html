@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Новости — C1 · Живой протокол — MITWORK</title>
+<meta name="description" content="Обновления порталов, обучение и события компании. В демо новости приведены как примеры.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,800&amp;family=Manrope:wght@400;600;700;800&amp;family=PT+Mono&amp;display=swap">
+<style>
+body{margin:0;background:#f5f2ea}
+a{color:#0e4d43;text-decoration:none}a:hover{color:#06302a}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.serif{font-family:Literata,Georgia,serif}
+.mono{font-family:'PT Mono',ui-monospace,monospace}
+.out{color:transparent;-webkit-text-stroke:2px #0e4d43}
+section[id]{scroll-margin-top:70px}
+</style>
+<style>html{scroll-behavior:smooth}body{overflow-x:hidden}#dc-root a{text-decoration:none}.demo-bar{position:fixed;right:16px;bottom:16px;z-index:99;display:flex;gap:8px;font:600 13px system-ui,sans-serif}.demo-bar a{background:#111;color:#fff !important;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.2)}</style>
+<style>:root{--dd-bg:#fff;--dd-line:2px solid #13201d;--dd-r:0;--dd-ink:#13201d;--dd-sh:6px 6px 0 #c6ecd9}</style>
+<link rel="stylesheet" href="../../../assets/site.css">
+</head>
+<body>
+<div id="dc-root"></div>
+<nav class="demo-bar" aria-label="Демо"><a href="../../../index.html">← Все дизайны</a></nav>
+<script>window.DC_BASE="../";window.DC_PATH="news/";</script>
+<script src="../../../assets/content.js"></script>
+<script src="../../../assets/pages.js"></script>
+<script src="../../../assets/base.js"></script>
+<script type="text/x-template" id="dc-tpl">
+<div style="font-family:Manrope,system-ui,sans-serif;color:#13201d;background:#f5f2ea">
+
+<header style="background:#ffd84a;border-bottom:2px solid #13201d;position:sticky;top:0;z-index:20">
+<div class="wrap" style="display:flex;align-items:center;gap:24px;height:68px;flex-wrap:wrap">
+<a href="{{base}}" style="display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.08em;color:#13201d"><span style="background:#13201d;color:#ffd84a;padding:4px 7px;font-size:13px">MW</span>MITWORK</a>
+<nav aria-label="Основное меню" style="display:flex;gap:20px;font-size:14px;flex:1;flex-wrap:wrap;font-weight:600">
+<sc-for list="{{ nav }}" as="n"><span class="dd"><a href="{{n.h}}" style="{{n.st}}">{{n.t}}</a><sc-if value="{{ n.has }}"><span class="dd-menu"><sc-for list="{{ n.kids }}" as="k"><a href="{{k.h}}">{{k.t}}</a></sc-for></span></sc-if></span></sc-for>
+</nav>
+<span class="mono" style="font-size:13px"><b>РУС</b> · ҚАЗ</span>
+<a href="{{eep.links.login}}" target="_blank" rel="noopener" style="background:#13201d;color:#ffd84a;padding:11px 18px;font-weight:700;font-size:14px">Войти в ЕЭП</a>
+</div>
+</header>
+<section>
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:48px;padding-top:64px;padding-bottom:88px;align-items:flex-start">
+<div style="flex:999 1 560px;min-width:0">
+<div class="mono" style="font-size:12px;margin-bottom:12px"><a href="{{base}}">Главная</a> / {{pg.crumb}}</div>
+<h1 class="serif" style="margin:0;font-size:clamp(34px,7vw,60px);line-height:1.05;font-weight:800;letter-spacing:-.02em">{{pg.title}}</h1>
+<p style="font-size:19px;line-height:1.55;max-width:600px;margin:28px 0 0;color:#2f3d38">{{pg.lead}}</p>
+<div style="display:flex;gap:12px;margin-top:36px;flex-wrap:wrap">
+<a href="{{pg.b1.h}}" target="{{pg.b1.tg}}" rel="noopener" style="background:#0e4d43;color:#fff;padding:18px 28px;font-weight:700">{{pg.b1.t}}</a>
+<a href="{{pg.b2.h}}" target="{{pg.b2.tg}}" rel="noopener" style="background:#ffd84a;color:#13201d;padding:16px 26px;font-weight:700;border:2px solid #13201d">{{pg.b2.t}}</a>
+</div>
+</div>
+<div style="flex:1 1 380px;min-width:0;background:#fff;border:2px solid #13201d;box-shadow:10px 10px 0 #c6ecd9">
+<div class="mono" style="padding:14px 20px;border-bottom:2px solid #13201d;font-size:12px">СМОТРИТЕ ТАКЖЕ</div>
+<a href="{{pg.side.0.h}}" style="display:flex;justify-content:space-between;padding:16px 20px;border-bottom:1px solid #e6e1d3;color:#13201d;font-weight:700"><span>{{pg.side.0.t}}</span><span>→</span></a>
+<a href="{{pg.side.1.h}}" style="display:flex;justify-content:space-between;padding:16px 20px;border-bottom:1px solid #e6e1d3;color:#13201d;font-weight:700"><span>{{pg.side.1.t}}</span><span>→</span></a>
+<a href="{{pg.side.2.h}}" style="display:flex;justify-content:space-between;padding:16px 20px;border-bottom:1px solid #e6e1d3;color:#13201d;font-weight:700"><span>{{pg.side.2.t}}</span><span>→</span></a>
+<a href="{{pg.side.3.h}}" style="display:flex;justify-content:space-between;padding:16px 20px;color:#13201d;font-weight:700"><span>{{pg.side.3.t}}</span><span>→</span></a>
+</div>
+</div>
+</section>
+
+<section id="news">
+<div class="wrap" style="padding-top:104px;padding-bottom:104px">
+<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:32px"><div style="display:flex;align-items:flex-end;gap:24px;flex-wrap:wrap"><span class="serif out" style="font-size:120px;font-weight:800;line-height:.8">1</span><h2 class="serif" style="font-size:48px;margin:0;font-weight:800">Новости</h2></div><span class="mono" style="font-size:12px;color:#4d5a55">раздел обновляется через редактор сайта</span></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:20px">
+<sc-for list="{{ news }}" as="n" hint-placeholder-count="3">
+<article style="display:flex;gap:20px;background:#fff;border:2px solid #13201d;padding:24px;color:#13201d">
+<div style="flex:0 0 72px;text-align:center;background:{{n.bg}};border:2px solid #13201d;padding:8px 0;align-self:flex-start"><div class="serif" style="font-size:30px;font-weight:800;line-height:1">{{n.dd}}</div><div class="mono" style="font-size:11px">{{n.mm}}</div></div>
+<div><div class="mono" style="font-size:12px;color:#0e4d43">{{n.tag}}</div><h3 class="serif" style="font-size:19px;font-weight:600;line-height:1.3;margin:8px 0 8px">{{n.t}}</h3><p style="margin:0;font-size:14px;line-height:1.5;color:#4d5a55">{{n.x}}</p></div>
+</article>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section id="contacts" style="background:#ffd84a;border-top:2px solid #13201d;border-bottom:2px solid #13201d">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:40px;padding-top:72px;padding-bottom:72px;align-items:flex-start">
+<div style="flex:2 1 480px"><h2 class="serif" style="font-size:48px;font-weight:800;margin:0;line-height:1.05">Станьте клиентом MITWORK</h2><p style="font-size:18px;line-height:1.5;margin:16px 0 0;max-width:560px">Ответим на вопросы, расскажем об условиях, сделаем индивидуальное предложение.</p></div>
+<div style="flex:1 1 300px;display:grid;gap:14px;font-size:17px">
+<div><div class="mono" style="font-size:12px">ЭЛ. АДРЕС</div><a href="mailto:{{company.email}}" style="font-weight:700;color:#13201d">{{company.email}}</a></div>
+<div><div class="mono" style="font-size:12px">ТЕЛЕФОН</div><a href="{{company.phoneHref}}" style="font-weight:700;color:#13201d">{{company.phone}}</a> · <a href="{{company.whatsapp}}" target="_blank" rel="noopener" style="font-weight:700;color:#13201d">WhatsApp</a></div>
+<div><div class="mono" style="font-size:12px">ТЕХПОДДЕРЖКА</div><a href="mailto:{{support}}" style="font-weight:700;color:#13201d">{{support}}</a> · {{company.supportPhone}} <span class="mono" style="font-size:12px">({{company.supportPhoneNote}})</span></div>
+<div><div class="mono" style="font-size:12px">АДРЕС</div>{{company.address}}</div>
+</div>
+</div>
+</section>
+
+<footer style="background:#e8e3d5">
+<div class="wrap mono" style="display:flex;flex-wrap:wrap;gap:16px 24px;justify-content:space-between;padding-top:32px;padding-bottom:32px;font-size:13px;color:#3d4743">
+<span>© {{company.legal}}, {{company.since}}–{{year}}. Все права защищены</span>
+<span style="display:flex;gap:14px;flex-wrap:wrap"><sc-for list="{{ portals }}" as="p" hint-placeholder-count="3"><a href="{{p.url}}" target="_blank" rel="noopener" style="color:#3d4743">{{p.name}}</a></sc-for><sc-for list="{{ footLinks }}" as="l"><a href="{{l.h}}" target="{{l.tg}}" rel="noopener" style="color:#3d4743">{{l.t}}</a></sc-for></span>
+<span style="display:flex;gap:14px;flex-wrap:wrap"><sc-for list="{{ social }}" as="s" hint-placeholder-count="4"><a href="{{s.h}}" target="_blank" rel="noopener" style="color:#3d4743">{{s.t}}</a></sc-for></span>
+</div>
+</footer>
+</div>
+</script>
+<script type="text/x-dc" id="dc-logic">class Component extends DCLogic {
+  renderVals() {
+    const v = window.mwVals({ on: 'color:#0e4d43;border-bottom:2px solid #0e4d43', off: 'color:#13201d', blocks: {
+      line: 'height:6px;background:#d6d0bf', short: 'height:8px;background:#d6d0bf;width:40%',
+      filt: 'height:16px;border:2px dashed #13201d', big: 'height:52px;background:#ffd84a;border:2px solid #13201d', ban: 'height:28px;background:#ffd84a;border:2px solid #13201d' },
+      plain: 'background:#fff;border:2px solid #13201d;padding:24px', whyBoxes: ['background:#c6ecd9;border:2px solid #13201d;padding:28px','background:#fff;border:2px solid #13201d;padding:28px','background:#ffd84a;border:2px solid #13201d;padding:28px;box-shadow:8px 8px 0 #13201d'], hot: 'background:#c6ecd9;border:2px solid #13201d;padding:24px;box-shadow:8px 8px 0 #13201d' });
+    const card = 'background:#fff;border:2px solid #13201d;padding:28px';
+    const mint = 'background:#c6ecd9;border:2px solid #13201d;padding:28px';
+    const bgs = ['#c6ecd9', '#ffd84a', '#fff'];
+    const mon = ['', 'ЯНВ', 'ФЕВ', 'МАР', 'АПР', 'МАЙ', 'ИЮН', 'ИЮЛ', 'АВГ', 'СЕН', 'ОКТ', 'НОЯ', 'ДЕК'];
+    return Object.assign(v, {
+      portals: v.portals.map((p, i) => Object.assign({}, p, { bg: bgs[i] })),
+      services: v.services.map((s, i) => Object.assign({}, s, { box: i % 3 === 0 ? mint : card })),
+      reviews: v.reviews.map((r, i) => Object.assign({}, r, { box: i % 3 === 1 ? mint : card })),
+      news: v.news.map((n, i) => Object.assign({}, n, { dd: n.d.slice(0, 2), mm: mon[+n.d.slice(3, 5)], bg: bgs[i % 3] }))
+    });
+  }
+}
+</script>
+<script src="../../../assets/dc-runtime.js"></script>
+</body>
+</html>

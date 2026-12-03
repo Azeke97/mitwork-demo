@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Аккредитация поставщиков — T1 · Классический корпоративный — MITWORK</title>
+<meta name="description" content="Аккредитация — процедура проверки компаний и предпринимателей. Поставщики проходят её один раз в год.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0;background:#fff}
+a{color:#1d4ed8;text-decoration:none}a:hover{color:#1e3a8a}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.ph{background:#e8edf5;border-radius:16px;display:flex;align-items:center;justify-content:center;color:#64748b;font-size:14px;text-align:center;padding:12px;box-sizing:border-box}
+.ic{width:52px;height:52px;border-radius:12px;background:#e0e9ff;display:flex;align-items:center;justify-content:center}
+.card{border:1px solid #e2e8f0;border-radius:16px;padding:28px;background:#fff}
+.btn{display:inline-block;background:#1d4ed8;color:#fff;padding:14px 24px;border-radius:10px;font-weight:600}
+.btn2{display:inline-block;background:#fff;border:1px solid #cbd5e1;color:#0f172a;padding:13px 22px;border-radius:10px;font-weight:600}
+.eyebrow{color:#1d4ed8;font-weight:600;font-size:14px}
+section[id]{scroll-margin-top:80px}
+</style>
+<style>html{scroll-behavior:smooth}body{overflow-x:hidden}#dc-root a{text-decoration:none}.demo-bar{position:fixed;right:16px;bottom:16px;z-index:99;display:flex;gap:8px;font:600 13px system-ui,sans-serif}.demo-bar a{background:#111;color:#fff !important;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.2)}</style>
+<style>:root{--dd-bg:#fff;--dd-line:1px solid #e2e8f0;--dd-r:12px;--dd-ink:#0f172a;--dd-sh:0 12px 32px rgba(15,23,42,.12)}</style>
+<link rel="stylesheet" href="../../../../assets/site.css">
+</head>
+<body>
+<div id="dc-root"></div>
+<nav class="demo-bar" aria-label="Демо"><a href="../../../../index.html">← Все дизайны</a></nav>
+<script>window.DC_BASE="../../";window.DC_PATH="eep/accreditation/";</script>
+<script src="../../../../assets/content.js"></script>
+<script src="../../../../assets/pages.js"></script>
+<script src="../../../../assets/base.js"></script>
+<script type="text/x-template" id="dc-tpl">
+<div style="font-family:Inter,system-ui,sans-serif;color:#0f172a;background:#fff">
+
+<header style="position:sticky;top:0;z-index:20;background:#fff">
+<div style="background:#f1f5f9;font-size:13px;color:#475569">
+<div class="wrap" style="display:flex;gap:24px;height:40px;align-items:center;flex-wrap:wrap">
+<a href="{{company.phoneHref}}" style="color:#475569">{{company.phone}}</a><a href="mailto:{{company.email}}" style="color:#475569">{{company.email}}</a><span style="flex:1"></span><a href="mailto:{{support}}" style="color:#475569">Техподдержка: {{support}}</a><span style="font-weight:600;color:#0f172a">РУС</span><span>ҚАЗ</span>
+</div>
+</div>
+<div class="wrap" style="display:flex;align-items:center;gap:28px;height:76px;flex-wrap:wrap;border-bottom:1px solid #e2e8f0">
+<a href="{{base}}" style="display:flex;align-items:center;gap:10px;color:#0f172a;font-weight:800;font-size:20px"><span style="width:36px;height:36px;border-radius:8px;background:#ffd525;display:flex;align-items:center;justify-content:center;font-size:13px">MW</span>MITWORK</a>
+<nav aria-label="Основное меню" style="display:flex;gap:24px;font-size:15px;font-weight:500;flex:1;flex-wrap:wrap">
+<sc-for list="{{ nav }}" as="n"><span class="dd"><a href="{{n.h}}" style="{{n.st}}">{{n.t}}</a><sc-if value="{{ n.has }}"><span class="dd-menu"><sc-for list="{{ n.kids }}" as="k"><a href="{{k.h}}">{{k.t}}</a></sc-for></span></sc-if></span></sc-for>
+</nav>
+<a href="{{eep.links.login}}" target="_blank" rel="noopener" class="btn" style="padding:12px 22px;font-size:15px">Войти в ЕЭП</a>
+</div>
+</header>
+<nav class="subnav" aria-label="Раздел ЕЭП"><div class="wrap"><sc-for list="{{ subnav }}" as="n"><a href="{{n.h}}" target="{{n.tg}}" rel="noopener" style="{{n.st}}">{{n.t}}</a></sc-for></div></nav>
+<section style="background:#f8fafc">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:56px;padding-top:72px;padding-bottom:80px;align-items:center">
+<div style="flex:1 1 480px;min-width:0">
+<div style="font-size:14px;color:#64748b"><a href="{{base}}">Главная</a> / {{pg.crumb}}</div>
+<h1 style="font-size:clamp(34px,7vw,46px);line-height:1.12;margin:18px 0 0;font-weight:800;letter-spacing:-.02em">{{pg.title}}</h1>
+<p style="font-size:18px;line-height:1.6;color:#475569;margin:20px 0 0;max-width:560px">{{pg.lead}}</p>
+<div style="display:flex;gap:12px;margin-top:32px;flex-wrap:wrap"><a href="{{pg.b1.h}}" target="{{pg.b1.tg}}" rel="noopener" class="btn" style="padding:16px 28px">{{pg.b1.t}}</a><a href="{{pg.b2.h}}" target="{{pg.b2.tg}}" rel="noopener" class="btn2" style="padding:15px 26px">{{pg.b2.t}}</a></div>
+<div style="display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:24px;font-size:14px;font-weight:600"><a href="{{pg.side.0.h}}">{{pg.side.0.t}}</a><a href="{{pg.side.1.h}}">{{pg.side.1.t}}</a><a href="{{pg.side.2.h}}">{{pg.side.2.t}}</a><a href="{{pg.side.3.h}}">{{pg.side.3.t}}</a></div>
+</div>
+<div class="ph" style="flex:1 1 440px;height:380px">Иллюстрация: {{pg.title}}</div>
+</div>
+</section>
+
+<section>
+<div class="wrap" style="padding-top:96px;display:flex;flex-wrap:wrap;gap:24px;align-items:center">
+<div style="flex:1 1 380px"><div class="eyebrow">АККРЕДИТАЦИЯ</div><h2 style="font-size:32px;margin:10px 0 12px;font-weight:800">Аккредитация для участия в закупках</h2><p style="margin:0;color:#475569;line-height:1.6">{{eep.accreditation.d}}</p></div>
+<sc-for list="{{ accr }}" as="a" hint-placeholder-count="2"><div style="{{a.st}}"><div style="font-size:13px;color:#64748b;font-weight:600">{{a.t}}</div><div style="font-size:36px;font-weight:800;margin:10px 0">{{a.time}}</div><div style="font-weight:600">{{a.price}}</div></div></sc-for>
+</div>
+</section>
+
+<section>
+<div class="wrap" style="padding-top:96px">
+<div style="text-align:center;margin-bottom:32px"><div class="eyebrow">{{pg.kick}}</div><h2 style="font-size:36px;margin:10px 0 8px;font-weight:800">{{pg.blocks.0.t}}</h2><p style="margin:0;color:#64748b">{{pg.blocks.0.note}}</p></div>
+<div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center"><sc-for list="{{ pg.blocks.0.list }}" as="k" hint-placeholder-count="5"><span style="background:#f1f5f9;border-radius:999px;padding:10px 18px;font-weight:600">{{k.t}}</span></sc-for></div>
+</div>
+</section>
+
+<section>
+<div class="wrap" style="padding-top:96px;padding-bottom:96px">
+<h2 style="font-size:28px;margin:0 0 20px;font-weight:800">{{pg.blocks.1.t}}</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:12px"><sc-for list="{{ pg.blocks.1.list }}" as="d" hint-placeholder-count="6"><a href="{{d.h}}" target="{{d.tg}}" rel="noopener" class="card" style="display:flex;justify-content:space-between;gap:12px;padding:18px 22px;color:#0f172a;font-weight:600"><span>{{d.t}}</span><span style="color:#1d4ed8">{{d.a}}</span></a></sc-for></div>
+</div>
+</section>
+
+<section id="contacts">
+<div class="wrap" style="padding-bottom:96px">
+<div style="background:#eef3ff;border-radius:24px;padding:48px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between">
+<div style="flex:1 1 420px"><h2 style="font-size:30px;margin:0;font-weight:800">Остались вопросы по ЕЭП?</h2><p style="margin:10px 0 0;color:#475569;font-size:17px">Ответим на вопросы, расскажем об условиях, сделаем индивидуальное предложение.</p></div>
+<div style="display:grid;gap:6px;font-weight:600"><sc-for list="{{ eep.emails }}" as="e" hint-placeholder-count="3"><a href="mailto:{{e}}">{{e}}</a></sc-for><a href="{{company.phoneHref}}" style="color:#0f172a">{{company.phone}}</a></div>
+</div>
+</div>
+</section>
+
+<footer style="background:#f1f5f9;border-top:1px solid #e2e8f0">
+<div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:32px;padding-top:56px;padding-bottom:40px;font-size:15px">
+<div><div style="font-weight:800;font-size:20px">MITWORK</div><p style="color:#475569;line-height:1.6;margin:12px 0 0">{{company.desc2}}</p></div>
+<div><div style="font-weight:700;margin-bottom:12px">Порталы</div><div style="display:grid;gap:8px"><sc-for list="{{ portals }}" as="p" hint-placeholder-count="3"><a href="{{p.url}}" target="_blank" rel="noopener">{{p.full}}</a></sc-for><sc-for list="{{ footLinks }}" as="l"><a href="{{l.h}}" target="{{l.tg}}" rel="noopener">{{l.t}}</a></sc-for></div></div>
+<div><div style="font-weight:700;margin-bottom:12px">Компания</div><div style="display:grid;gap:8px"><sc-for list="{{ nav }}" as="n" hint-placeholder-count="8"><a href="{{n.h}}">{{n.t}}</a></sc-for></div></div>
+<div><div style="font-weight:700;margin-bottom:12px">Контакты</div><div style="display:grid;gap:8px;color:#475569"><a href="{{company.phoneHref}}" style="color:#475569">{{company.phone}}</a><a href="mailto:{{company.email}}" style="color:#475569">{{company.email}}</a><a href="mailto:{{support}}" style="color:#475569">{{support}}</a><span>{{company.address}}</span></div></div>
+</div>
+<div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:20px;padding-bottom:28px;border-top:1px solid #e2e8f0;font-size:13px;color:#64748b"><span>© {{company.legal}}, {{company.since}}–{{year}}. Все права защищены.</span><span style="display:flex;gap:14px"><sc-for list="{{ social }}" as="s" hint-placeholder-count="4"><a href="{{s.h}}" target="_blank" rel="noopener" style="color:#64748b">{{s.t}}</a></sc-for></span></div>
+</footer>
+</div>
+</script>
+<script type="text/x-dc" id="dc-logic">class Component extends DCLogic {
+  renderVals() {
+    const v = window.mwVals({ on: 'color:#1d4ed8;font-weight:700', off: 'color:#0f172a', blocks: {
+      line: 'height:8px;background:#e2e8f0;border-radius:4px', short: 'height:8px;background:#e2e8f0;border-radius:4px;width:40%',
+      filt: 'height:18px;border:2px dashed #94a3b8;border-radius:6px', big: 'height:56px;background:#1d4ed8;border-radius:8px', ban: 'height:30px;background:#1d4ed8;border-radius:8px' },
+      plain: 'flex:1 1 240px;border:1px solid #e2e8f0;border-radius:16px;padding:28px;background:#fff', hot: 'flex:1 1 240px;border:2px solid #1d4ed8;border-radius:16px;padding:27px;background:#eef3ff',
+      tariffPlain: 'border:1px solid #e2e8f0;border-radius:16px;padding:24px;background:#fff', tariffHot: 'border:2px solid #1d4ed8;border-radius:16px;padding:23px;background:#eef3ff',
+      geoFirst: 'background:#e0e9ff;color:#1d4ed8;border-radius:999px;padding:8px 16px;font-weight:600', geoRest: 'background:#f1f5f9;border-radius:999px;padding:8px 16px;font-weight:600' });
+    const icons = ['M4 6h16M4 12h16M4 18h10', 'M12 4l9 5-9 5-9-5 9-5zM5 12v5l7 4 7-4v-5', 'M4 19V9M10 19V5M16 19v-7M22 19H2', 'M8 9l-4 3 4 3M16 9l4 3-4 3M14 5l-4 14'];
+    return Object.assign(v, {
+      services: v.services.map((s, i) => Object.assign({}, s, { icon: icons[i] })),
+      portals: v.portals.map((p, i) => Object.assign({}, p, { dir: i % 2 ? 'row-reverse' : 'row' })),
+      reviews: v.reviews.map(r => Object.assign({}, r, { ini: r.who.replace(/[«»"]/g, '').split(/\s+/).filter(w => /^[A-Za-zА-Яа-яЁё]/.test(w)).slice(0, 2).map(w => w[0].toUpperCase()).join('') }))
+    });
+  }
+}
+</script>
+<script src="../../../../assets/dc-runtime.js"></script>
+</body>
+</html>

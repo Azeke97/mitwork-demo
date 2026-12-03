@@ -1,0 +1,21 @@
+/* Общая механика меню. Цвета и скругления задаёт каждый дизайн через переменные. */
+.dd{position:relative;display:inline-block}
+.dd-menu{display:none;position:absolute;left:-16px;top:100%;min-width:250px;padding:8px 0;z-index:30;background:var(--dd-bg);border:var(--dd-line);border-radius:var(--dd-r);box-shadow:var(--dd-sh,none);text-transform:none}
+.dd-menu a{display:block;padding:10px 16px;font-size:14px;color:var(--dd-ink)}
+.dd:hover .dd-menu,.dd:focus-within .dd-menu{display:block}
+.subnav{background:var(--dd-bg);border-bottom:var(--dd-line)}
+.subnav .wrap{display:flex;gap:10px 24px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px;font-size:14px;font-weight:600}
+.page-end{height:96px}
+@media(max-width:900px){
+  header{position:static !important}
+  header .wrap{height:auto !important;padding-top:12px;padding-bottom:12px;gap:12px 20px !important}
+  header nav{flex:1 0 100% !important;order:5}
+  .dd-menu{display:none !important}
+  article:has(+aside){border-right:0 !important;padding-right:0 !important}
+  article+aside{padding:28px 0 0 !important}
+}
+@media(max-width:480px){
+  #dc-root h2{font-size:clamp(22px,7.2vw,30px) !important;overflow-wrap:break-word}
+  #dc-root .wrap>*{min-width:0 !important;max-width:100%}
+  #dc-root .wrap>div[style*="flex:"]{flex-basis:100% !important}
+}

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Обучение электронным закупкам — A · Запечатано — MITWORK</title>
+<meta name="description" content="Обучающие курсы от создателей портала: весь функционал для поставщиков и заказчиков, онлайн или на выезде.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&amp;family=JetBrains+Mono:wght@400;600&amp;family=Onest:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;background:#0b0f0e}
+a{color:#19d3a2;text-decoration:none}a:hover{color:#7cf0cf}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+.disp{font-family:Unbounded,'Arial Black',sans-serif}
+.grid-bg{background-image:linear-gradient(#16201d 1px,transparent 1px),linear-gradient(90deg,#16201d 1px,transparent 1px);background-size:48px 48px}
+section[id]{scroll-margin-top:72px}
+</style>
+<style>html{scroll-behavior:smooth}body{overflow-x:hidden}#dc-root a{text-decoration:none}.demo-bar{position:fixed;right:16px;bottom:16px;z-index:99;display:flex;gap:8px;font:600 13px system-ui,sans-serif}.demo-bar a{background:#111;color:#fff !important;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.2)}</style>
+<style>:root{--dd-bg:#101715;--dd-line:1px solid #22302b;--dd-r:0;--dd-ink:#e8efe9;--dd-sh:none}</style>
+<link rel="stylesheet" href="../../../assets/site.css">
+</head>
+<body>
+<div id="dc-root"></div>
+<nav class="demo-bar" aria-label="Демо"><a href="../../../index.html">← Все дизайны</a></nav>
+<script>window.DC_BASE="../";window.DC_PATH="training/";</script>
+<script src="../../../assets/content.js"></script>
+<script src="../../../assets/pages.js"></script>
+<script src="../../../assets/base.js"></script>
+<script type="text/x-template" id="dc-tpl">
+<div style="font-family:Onest,system-ui,sans-serif;color:#e8efe9;background:#0b0f0e;min-height:900px">
+
+<header style="border-bottom:1px solid #22302b;position:sticky;top:0;background:#0b0f0e;z-index:20">
+<div class="wrap" style="display:flex;align-items:center;gap:28px;height:72px;flex-wrap:wrap">
+<a href="{{base}}" style="display:flex;align-items:center;gap:10px;color:#e8efe9">
+<span class="disp" style="background:#ffd525;color:#111;font-weight:800;font-size:14px;padding:6px 8px">MW</span>
+<span class="disp" style="font-weight:600;font-size:15px;letter-spacing:.08em">MITWORK</span>
+</a>
+<nav aria-label="Основное меню" style="display:flex;gap:22px;font-size:14px;flex:1;flex-wrap:wrap">
+<sc-for list="{{ nav }}" as="n"><span class="dd"><a href="{{n.h}}" style="{{n.st}}">{{n.t}}</a><sc-if value="{{ n.has }}"><span class="dd-menu"><sc-for list="{{ n.kids }}" as="k"><a href="{{k.h}}">{{k.t}}</a></sc-for></span></sc-if></span></sc-for>
+</nav>
+<span class="mono" style="font-size:12px;color:#8fa39a"><span style="color:#e8efe9">РУС</span> / ҚАЗ</span>
+<a href="{{eep.links.login}}" target="_blank" rel="noopener" class="mono" style="font-size:13px;border:1px solid #19d3a2;padding:10px 16px">Войти в ЕЭП</a>
+</div>
+<div class="wrap mono" style="display:flex;gap:28px;height:44px;align-items:center;font-size:12px;color:#8fa39a;border-top:1px solid #16201d;flex-wrap:wrap">
+<span style="color:#19d3a2">ПОРТАЛЫ/</span>
+<sc-for list="{{ portals }}" as="p" hint-placeholder-count="3"><a href="{{p.url}}" target="_blank" rel="noopener" style="color:#e8efe9">{{p.name}} ↗</a></sc-for>
+<span style="flex:1"></span>
+<a href="mailto:{{support}}" style="color:#8fa39a">техподдержка: {{support}}</a>
+</div>
+</header>
+<section class="grid-bg" style="border-bottom:1px solid #22302b">
+<div class="wrap" style="padding-top:72px;padding-bottom:80px">
+<div class="mono" style="font-size:12px;color:#19d3a2;margin-bottom:24px"><a href="{{base}}" style="color:#8fa39a">главная</a> / {{pg.crumb}}</div>
+<div style="display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start">
+<div style="flex:999 1 560px;min-width:0">
+<h1 class="disp" style="margin:0;font-size:clamp(34px,7vw,60px);line-height:1.06;font-weight:800;letter-spacing:-.02em">{{pg.title}}</h1>
+<p style="font-size:19px;line-height:1.55;color:#b5c4bd;max-width:640px;margin:28px 0 0">{{pg.lead}}</p>
+<div style="display:flex;gap:12px;margin-top:36px;flex-wrap:wrap">
+<a href="{{pg.b1.h}}" target="{{pg.b1.tg}}" rel="noopener" style="background:#ffd525;color:#111;font-weight:600;padding:18px 28px;font-size:16px">{{pg.b1.t}}</a>
+<a href="{{pg.b2.h}}" target="{{pg.b2.tg}}" rel="noopener" style="border:1px solid #3a4a44;color:#e8efe9;padding:18px 28px;font-size:16px">{{pg.b2.t}}</a>
+</div>
+</div>
+<div style="flex:1 1 360px;min-width:0;background:#101715;border:1px solid #22302b">
+<div class="mono" style="padding:16px 20px;border-bottom:1px solid #22302b;font-size:12px;color:#8fa39a">СМОТРИТЕ ТАКЖЕ</div>
+<a href="{{pg.side.0.h}}" class="mono" style="display:flex;justify-content:space-between;padding:16px 20px;border-bottom:1px solid #16201d;font-size:14px;color:#e8efe9"><span>{{pg.side.0.t}}</span><span>→</span></a>
+<a href="{{pg.side.1.h}}" class="mono" style="display:flex;justify-content:space-between;padding:16px 20px;border-bottom:1px solid #16201d;font-size:14px;color:#e8efe9"><span>{{pg.side.1.t}}</span><span>→</span></a>
+<a href="{{pg.side.2.h}}" class="mono" style="display:flex;justify-content:space-between;padding:16px 20px;border-bottom:1px solid #16201d;font-size:14px;color:#e8efe9"><span>{{pg.side.2.t}}</span><span>→</span></a>
+<a href="{{pg.side.3.h}}" class="mono" style="display:flex;justify-content:space-between;padding:16px 20px;font-size:14px;color:#e8efe9"><span>{{pg.side.3.t}}</span><span>→</span></a>
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap" style="padding-top:96px">
+<div class="mono" style="font-size:12px;color:#19d3a2;margin-bottom:20px">// {{pg.blocks.0.t}}</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:1px;background:#22302b;border:1px solid #22302b">
+<sc-for list="{{ pg.blocks.0.list }}" as="t" hint-placeholder-count="4"><div style="background:#0b0f0e;padding:32px"><div class="mono" style="color:#ffd525;font-size:13px">{{t.n}}</div><h3 style="font-size:20px;margin:16px 0 10px;font-weight:600">{{t.t}}</h3><p style="margin:0;color:#b5c4bd;line-height:1.6;font-size:15px">{{t.d}}</p></div></sc-for>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap" style="padding-top:96px;padding-bottom:96px">
+<div class="mono" style="font-size:12px;color:#19d3a2;margin-bottom:20px">// {{pg.blocks.1.t}}</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:1px">
+<sc-for list="{{ pg.blocks.1.list }}" as="d" hint-placeholder-count="6"><a href="{{d.h}}" target="{{d.tg}}" rel="noopener" class="mono" style="display:flex;justify-content:space-between;gap:12px;box-shadow:0 0 0 1px #22302b;background:#0b0f0e;padding:20px 24px;font-size:14px;color:#e8efe9"><span>{{d.t}}</span><span style="color:#19d3a2">{{d.a}}</span></a></sc-for>
+</div>
+</div>
+</section>
+
+<section id="contacts" style="background:#ffd525;color:#111">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start;justify-content:space-between;padding-top:80px;padding-bottom:80px">
+<div style="flex:1 1 480px"><h2 class="disp" style="font-size:44px;font-weight:800;margin:0;line-height:1.08">Станьте клиентом MITWORK</h2><p style="font-size:18px;line-height:1.5;margin:20px 0 0;max-width:560px">Ответим на вопросы, расскажем об условиях, сделаем индивидуальное предложение.</p></div>
+<div class="mono" style="flex:1 1 320px;display:grid;gap:14px;font-size:15px">
+<div><div style="font-size:11px;opacity:.7">ЭЛ. АДРЕС</div><a href="mailto:{{company.email}}" style="color:#111;font-weight:600">{{company.email}}</a></div>
+<div><div style="font-size:11px;opacity:.7">ТЕЛЕФОН</div><a href="{{company.phoneHref}}" style="color:#111;font-weight:600">{{company.phone}}</a> · <a href="{{company.whatsapp}}" target="_blank" rel="noopener" style="color:#111;font-weight:600">WhatsApp</a></div>
+<div><div style="font-size:11px;opacity:.7">ТЕХПОДДЕРЖКА</div><a href="mailto:{{support}}" style="color:#111;font-weight:600">{{support}}</a> · {{company.supportPhone}} <span style="opacity:.7">({{company.supportPhoneNote}})</span></div>
+<div><div style="font-size:11px;opacity:.7">АДРЕС</div>{{company.address}}</div>
+</div>
+</div>
+</section>
+
+<footer style="border-top:1px solid #22302b">
+<div class="wrap mono" style="display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;padding-top:40px;padding-bottom:40px;font-size:13px;color:#8fa39a">
+<span>© {{company.legal}}, {{company.since}}–{{year}}. Все права защищены</span>
+<span style="display:flex;gap:16px;flex-wrap:wrap"><sc-for list="{{ portals }}" as="p" hint-placeholder-count="3"><a href="{{p.url}}" target="_blank" rel="noopener" style="color:#8fa39a">{{p.name}}</a></sc-for><sc-for list="{{ footLinks }}" as="l"><a href="{{l.h}}" target="{{l.tg}}" rel="noopener" style="color:#8fa39a">{{l.t}}</a></sc-for></span>
+<span style="display:flex;gap:16px;flex-wrap:wrap"><sc-for list="{{ social }}" as="s" hint-placeholder-count="4"><a href="{{s.h}}" target="_blank" rel="noopener" style="color:#8fa39a">{{s.t}}</a></sc-for></span>
+</div>
+</footer>
+</div>
+</script>
+<script type="text/x-dc" id="dc-logic">class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { tab: 0 }; }
+  renderVals() {
+    const v = window.mwVals({ on: 'color:#19d3a2', off: 'color:#e8efe9', blocks: {
+      line: 'height:6px;background:#22302b', short: 'height:8px;background:#22302b;width:40%',
+      filt: 'height:16px;border:1px solid #3a4a44', big: 'height:56px;background:#19d3a2', ban: 'height:30px;background:#19d3a2' },
+      plain: 'border:1px solid #22302b;padding:28px 24px;background:#0b0f0e', hot: 'border:1px solid #ffd525;padding:28px 24px;background:#141a10' });
+    const on = 'background:#19d3a2;color:#06110d;border:0;padding:12px 20px;font-size:13px;font-weight:600;cursor:pointer;min-height:44px';
+    const off = 'background:transparent;color:#8fa39a;border:0;padding:12px 20px;font-size:13px;cursor:pointer;min-height:44px';
+    const i = this.state.tab;
+    return Object.assign(v, {
+      cur: v.portals[i],
+      tabs: v.portals.map((p, k) => ({ name: p.name, st: k === i ? on : off, pick: () => this.setState({ tab: k }) }))
+    });
+  }
+}
+</script>
+<script src="../../../assets/dc-runtime.js"></script>
+</body>
+</html>
