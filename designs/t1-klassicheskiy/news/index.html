@@ -13,7 +13,8 @@ a{color:#1d4ed8;text-decoration:none}a:hover{color:#1e3a8a}
 .ph{background:#e8edf5;border-radius:16px;display:flex;align-items:center;justify-content:center;color:#64748b;font-size:14px;text-align:center;padding:12px;box-sizing:border-box}
 .ic{width:52px;height:52px;border-radius:12px;background:#e0e9ff;display:flex;align-items:center;justify-content:center}
 .card{border:1px solid #e2e8f0;border-radius:16px;padding:28px;background:#fff}
-.btn{display:inline-block;background:#1d4ed8;color:#fff;padding:14px 24px;border-radius:10px;font-weight:600}
+a.btn:hover{background:#f5c800;color:#0f172a}.eyebrow:before{content:"";display:inline-block;width:20px;height:3px;border-radius:2px;background:#ffd525;margin-right:10px;vertical-align:middle}
+.btn{display:inline-block;background:#ffd525;color:#0f172a;padding:14px 24px;border-radius:10px;font-weight:600}
 .btn2{display:inline-block;background:#fff;border:1px solid #cbd5e1;color:#0f172a;padding:13px 22px;border-radius:10px;font-weight:600}
 .eyebrow{color:#1d4ed8;font-weight:600;font-size:14px}
 section[id]{scroll-margin-top:80px}
@@ -72,7 +73,7 @@ section[id]{scroll-margin-top:80px}
 
 <section id="contacts">
 <div class="wrap" style="padding-bottom:96px">
-<div style="background:#eef3ff;border-radius:24px;padding:48px;display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start;justify-content:space-between">
+<div style="background:#fff6d1;border-radius:24px;padding:48px;display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start;justify-content:space-between">
 <div style="flex:1 1 420px"><h2 style="font-size:34px;margin:0;font-weight:800">Станьте клиентом MITWORK</h2><p style="margin:10px 0 0;color:#475569;font-size:17px;line-height:1.6">Ответим на вопросы, расскажем об условиях, сделаем индивидуальное предложение.</p></div>
 <div style="flex:1 1 320px;display:grid;gap:10px;font-size:15px">
 <div><b>Эл. адрес:</b> <a href="mailto:{{company.email}}">{{company.email}}</a></div>
@@ -97,11 +98,11 @@ section[id]{scroll-margin-top:80px}
 </script>
 <script type="text/x-dc" id="dc-logic">class Component extends DCLogic {
   renderVals() {
-    const v = window.mwVals({ on: 'color:#1d4ed8;font-weight:700', off: 'color:#0f172a', blocks: {
+    const v = window.mwVals({ on: 'color:#0f172a;font-weight:700;border-bottom:3px solid #ffd525;padding-bottom:4px', off: 'color:#0f172a', blocks: {
       line: 'height:8px;background:#e2e8f0;border-radius:4px', short: 'height:8px;background:#e2e8f0;border-radius:4px;width:40%',
-      filt: 'height:18px;border:2px dashed #94a3b8;border-radius:6px', big: 'height:56px;background:#1d4ed8;border-radius:8px', ban: 'height:30px;background:#1d4ed8;border-radius:8px' },
-      plain: 'flex:1 1 240px;border:1px solid #e2e8f0;border-radius:16px;padding:28px;background:#fff', hot: 'flex:1 1 240px;border:2px solid #1d4ed8;border-radius:16px;padding:27px;background:#eef3ff',
-      tariffPlain: 'border:1px solid #e2e8f0;border-radius:16px;padding:24px;background:#fff', tariffHot: 'border:2px solid #1d4ed8;border-radius:16px;padding:23px;background:#eef3ff',
+      filt: 'height:18px;border:2px dashed #94a3b8;border-radius:6px', big: 'height:56px;background:#ffd525;border-radius:8px', ban: 'height:30px;background:#ffd525;border-radius:8px' },
+      plain: 'flex:1 1 240px;border:1px solid #e2e8f0;border-radius:16px;padding:28px;background:#fff', hot: 'flex:1 1 240px;border:2px solid #ffd525;border-radius:16px;padding:27px;background:#fffbea',
+      tariffPlain: 'border:1px solid #e2e8f0;border-radius:16px;padding:24px;background:#fff', tariffHot: 'border:2px solid #ffd525;border-radius:16px;padding:23px;background:#fffbea',
       geoFirst: 'background:#e0e9ff;color:#1d4ed8;border-radius:999px;padding:8px 16px;font-weight:600', geoRest: 'background:#f1f5f9;border-radius:999px;padding:8px 16px;font-weight:600' });
     const icons = ['M4 6h16M4 12h16M4 18h10', 'M12 4l9 5-9 5-9-5 9-5zM5 12v5l7 4 7-4v-5', 'M4 19V9M10 19V5M16 19v-7M22 19H2', 'M8 9l-4 3 4 3M16 9l4 3-4 3M14 5l-4 14'];
     return Object.assign(v, {

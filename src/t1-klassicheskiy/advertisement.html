@@ -59,9 +59,9 @@ section[id]{scroll-margin-top:80px}
 </div>
 </section>
 
-<section style="background:#1d4ed8;color:#fff">
+<section style="background:#14244a;color:#fff">
 <div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:24px;padding-top:56px;padding-bottom:56px;text-align:center">
-<sc-for list="{{ ad.numbers }}" as="n" hint-placeholder-count="3"><div><div style="font-size:44px;font-weight:800">{{n.v}}</div><div style="opacity:.85;line-height:1.5">{{n.k}}</div></div></sc-for>
+<sc-for list="{{ ad.numbers }}" as="n" hint-placeholder-count="3"><div><div style="font-size:44px;font-weight:800;color:#ffd525">{{n.v}}</div><div style="opacity:.85;line-height:1.5">{{n.k}}</div></div></sc-for>
 </div>
 </section>
 
@@ -93,7 +93,7 @@ section[id]{scroll-margin-top:80px}
 
 <section id="contacts">
 <div class="wrap" style="padding-bottom:96px">
-<div style="background:#eef3ff;border-radius:24px;padding:48px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between">
+<div style="background:#fff6d1;border-radius:24px;padding:48px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between">
 <div style="flex:1 1 420px"><h2 style="font-size:32px;margin:0;font-weight:800">{{ad.contactTitle}}</h2><p style="margin:10px 0 0;color:#475569;font-size:17px">Подготовим индивидуальное предложение по формату и срокам.</p></div>
 <div style="display:grid;gap:6px;font-weight:600"><a href="mailto:{{ad.email}}">{{ad.email}}</a><sc-for list="{{ adPhones }}" as="p" hint-placeholder-count="3"><a href="{{p.h}}" style="color:#0f172a">{{p.t}}</a></sc-for></div>
 </div>

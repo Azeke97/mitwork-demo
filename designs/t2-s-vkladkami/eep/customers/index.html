@@ -12,7 +12,8 @@ a{color:#027a69;text-decoration:none}a:hover{color:#015548}
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px;box-sizing:border-box}
 .ph{background:#e6f2ef;display:flex;align-items:center;justify-content:center;color:#4b635d;font-size:14px;text-align:center;padding:12px;box-sizing:border-box}
 .inp{width:100%;box-sizing:border-box;border:1px solid #cfdad7;border-radius:8px;padding:14px 16px;font:inherit;font-size:15px;background:#fff}
-.btn{display:inline-block;background:#02a68e;color:#fff;padding:14px 26px;border-radius:6px;font-weight:700}
+a.btn:hover,button.btn:hover{background:#f5c800;color:#1c2b28}
+.btn{display:inline-block;background:#ffd525;color:#1c2b28;padding:14px 26px;border-radius:6px;font-weight:700}
 .btn2{display:inline-block;background:#fff;color:#1c2b28;padding:14px 26px;border-radius:6px;font-weight:700;border:1px solid #cfdad7}
 .h2{font-size:36px;font-weight:800;margin:0;text-align:center}
 .chk{width:24px;height:24px;border-radius:50%;background:#02a68e;color:#fff;font-size:13px;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
@@ -39,7 +40,7 @@ section[id]{scroll-margin-top:84px}
 <sc-for list="{{ nav }}" as="n"><span class="dd"><a href="{{n.h}}" style="{{n.st}}">{{n.t}}</a><sc-if value="{{ n.has }}"><span class="dd-menu"><sc-for list="{{ n.kids }}" as="k"><a href="{{k.h}}">{{k.t}}</a></sc-for></span></sc-if></span></sc-for>
 </nav>
 <span style="font-size:13px"><b>РУС</b> · ҚАЗ</span>
-<a href="{{eep.links.login}}" target="_blank" rel="noopener" style="border:2px solid #02a68e;color:#027a69;padding:10px 18px;border-radius:6px;font-weight:700;font-size:14px">Войти в ЕЭП</a>
+<a href="{{eep.links.login}}" target="_blank" rel="noopener" style="border:2px solid #ffd525;background:#ffd525;color:#1c2b28;padding:10px 18px;border-radius:6px;font-weight:700;font-size:14px">Войти в ЕЭП</a>
 </div>
 </header>
 <nav class="subnav" aria-label="Раздел ЕЭП"><div class="wrap"><sc-for list="{{ subnav }}" as="n"><a href="{{n.h}}" target="{{n.tg}}" rel="noopener" style="{{n.st}}">{{n.t}}</a></sc-for></div></nav>
@@ -79,7 +80,7 @@ section[id]{scroll-margin-top:84px}
 </div>
 </section>
 
-<section id="contacts" style="background:#eef7f5">
+<section id="contacts" style="background:#fff8dc">
 <div class="wrap" style="display:flex;flex-wrap:wrap;gap:48px;padding-top:80px;padding-bottom:80px;align-items:center">
 <div style="flex:1 1 420px"><h2 style="font-size:34px;font-weight:800;margin:0 0 12px">Стать заказчиком на Евразийском электронном портале</h2><p style="color:#4b635d;margin:0;font-size:16px">Ответим на вопросы, расскажем об условиях, сделаем индивидуальное предложение</p></div>
 <div style="flex:1 1 320px;display:grid;gap:10px;font-size:16px;font-weight:600"><sc-for list="{{ eep.emails }}" as="e" hint-placeholder-count="3"><a href="mailto:{{e}}">{{e}}</a></sc-for><a href="{{company.phoneHref}}" style="color:#1c2b28">{{company.phone}}</a></div>
@@ -99,13 +100,13 @@ section[id]{scroll-margin-top:84px}
 <script type="text/x-dc" id="dc-logic">class Component extends DCLogic {
   constructor(p) { super(p); this.state = { tab: 0, slot: 0 }; }
   renderVals() {
-    const v = window.mwVals({ on: 'color:#027a69;border-bottom:2px solid #02a68e', off: 'color:#1c2b28', blocks: {
+    const v = window.mwVals({ on: 'color:#027a69;border-bottom:3px solid #ffd525', off: 'color:#1c2b28', blocks: {
       line: 'height:10px;background:#dfe8e5;border-radius:4px', short: 'height:10px;background:#dfe8e5;border-radius:4px;width:60%',
-      filt: 'height:36px;border:2px dashed #9fbfb7;border-radius:6px', big: 'height:90px;background:#02a68e;border-radius:8px', ban: 'height:48px;background:#02a68e;border-radius:8px' },
-      plain: 'flex:1 1 240px;border:1px solid #e3ebe9;border-radius:12px;padding:28px;background:#fff', hot: 'flex:1 1 240px;border:2px solid #02a68e;border-radius:12px;padding:27px;background:#eef7f5',
-      tariffPlain: 'background:#fff;border-radius:12px;padding:28px 24px;border:1px solid #e3ebe9', tariffHot: 'background:#fff;border-radius:12px;padding:28px 24px;border:2px solid #02a68e;box-shadow:0 6px 20px rgba(2,166,142,.15)',
+      filt: 'height:36px;border:2px dashed #9fbfb7;border-radius:6px', big: 'height:90px;background:#ffd525;border-radius:8px', ban: 'height:48px;background:#ffd525;border-radius:8px' },
+      plain: 'flex:1 1 240px;border:1px solid #e3ebe9;border-radius:12px;padding:28px;background:#fff', hot: 'flex:1 1 240px;border:2px solid #ffd525;border-radius:12px;padding:27px;background:#fffbea',
+      tariffPlain: 'background:#fff;border-radius:12px;padding:28px 24px;border:1px solid #e3ebe9', tariffHot: 'background:#fff;border-radius:12px;padding:28px 24px;border:2px solid #ffd525;box-shadow:0 6px 20px rgba(255,213,37,.3)',
       geoFirst: 'background:#fff;border-radius:10px;padding:18px;text-align:center;font-weight:700;border-bottom:3px solid #02a68e', geoRest: 'background:#fff;border-radius:10px;padding:18px;text-align:center;font-weight:700' });
-    const on = 'background:none;border:0;border-bottom:3px solid #02a68e;margin-bottom:-2px;padding:14px 26px;font:inherit;font-weight:700;font-size:16px;color:#027a69;cursor:pointer;min-height:44px';
+    const on = 'background:none;border:0;border-bottom:3px solid #ffd525;margin-bottom:-2px;padding:14px 26px;font:inherit;font-weight:700;font-size:16px;color:#027a69;cursor:pointer;min-height:44px';
     const off = 'background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-2px;padding:14px 26px;font:inherit;font-weight:600;font-size:16px;color:#4b635d;cursor:pointer;min-height:44px';
     const i = this.state.tab, j = this.state.slot;
     return Object.assign(v, {
