@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Реклама на ЕЭП — D2 · Пульс систем — MITWORK</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0;background:#f6f7f4}
+a{color:#111613}a:hover{color:#0d8a52}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.mono{font-family:'IBM Plex Mono',ui-monospace,monospace}
+.card{background:#fff;border:1px solid #e1e4dd;border-radius:16px}
+.live{display:inline-flex;align-items:center;gap:8px;font-family:'IBM Plex Mono',monospace;font-size:12px;color:#0d8a52}
+.live:before{content:'';width:8px;height:8px;border-radius:50%;background:#1fbf75;box-shadow:0 0 0 4px #d4f5e3}
+</style>
+<style>#dc-root a{text-decoration:none}.demo-bar{position:fixed;right:16px;bottom:16px;z-index:99;display:flex;gap:8px;font:600 13px system-ui,sans-serif}.demo-bar a{background:#111;color:#fff !important;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.2)}</style>
+</head>
+<body>
+<div id="dc-root"></div>
+<nav class="demo-bar" aria-label="Демо"><a href="../../../index.html">← Все дизайны</a></nav>
+<script type="text/x-template" id="dc-tpl"><div style="font-family:'Golos Text',system-ui,sans-serif;color:#111613;background:#f6f7f4">
+
+<header style="border-bottom:1px solid #e1e4dd;background:#f6f7f4">
+<div class="wrap" style="display:flex;align-items:center;gap:28px;height:68px;flex-wrap:wrap">
+<a href="../" style="display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.04em"><span style="width:28px;height:28px;border-radius:8px;background:#ffd525;display:flex;align-items:center;justify-content:center;font-size:11px">MW</span>MITWORK</a>
+<nav style="display:flex;gap:24px;font-size:15px;font-weight:500;flex:1;flex-wrap:wrap">
+<a href="../">Порталы</a><a href="../">Услуги</a><a href="../">Безопасность</a><a href="../">Проекты</a><a href="../">Новости</a><a href="../">Контакты</a><a href="./" aria-current="page">Реклама</a>
+</nav>
+<a href="../" class="mono" style="font-size:13px;color:#5d645e">RU · KZ</a>
+<a href="../" style="background:#111613;color:#fff;padding:11px 18px;border-radius:10px;font-weight:600;font-size:14px">Обсудить проект</a>
+</div>
+</header><section>
+<div class="wrap" style="padding-top:72px;padding-bottom:72px">
+<div style="display:flex;flex-wrap:wrap;gap:48px;align-items:flex-end">
+<div style="flex:2 1 560px;min-width:0">
+<span class="live">Площадка ЕЭП · трафик за последние 30 дней</span>
+<h1 style="font-size:68px;line-height:1.02;margin:22px 0 0;font-weight:800;letter-spacing:-.035em">Реклама на портале, где<br>каждый день <span style="color:#0d8a52">200 новых тендеров</span></h1>
+</div>
+<div style="flex:1 1 340px;min-width:0">
+<p style="font-size:18px;line-height:1.6;margin:0;color:#3d443e">Баннеры на Евразийском электронном портале — третьем по величине портале закупок Казахстана. Аудитория — предприниматели, закупщики и руководители из всех регионов.</p>
+<a href="#contacts" style="display:inline-block;margin-top:24px;background:#1fbf75;color:#0b2a1b;padding:15px 24px;border-radius:10px;font-weight:700">Обсудить размещение</a>
+</div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px;margin-top:56px">
+<sc-for list="{{ metrics }}" as="m" hint-placeholder-count="3">
+<div class="card" style="padding:22px 24px">
+<div class="mono" style="font-size:12px;color:#5d645e">{{m.src}}</div>
+<div style="font-size:48px;font-weight:800;letter-spacing:-.02em;margin-top:14px">{{m.v}}</div>
+<div style="font-size:14px;color:#3d443e;margin-top:4px">{{m.k}}</div>
+<div style="display:flex;align-items:flex-end;gap:3px;height:36px;margin-top:16px" aria-hidden="true"><sc-for list="{{ m.bars }}" as="b" hint-placeholder-count="20"><span style="flex:1;background:#cfeedd;border-radius:2px;height:{{b}}%"></span></sc-for></div>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section id="formats" style="background:#fff;border-top:1px solid #e1e4dd;border-bottom:1px solid #e1e4dd">
+<div class="wrap" style="padding-top:96px;padding-bottom:96px">
+<div class="mono" style="font-size:13px;color:#0d8a52">01 / РЕКЛАМНЫЕ МЕСТА</div>
+<h2 style="font-size:48px;margin:12px 0 40px;font-weight:800;letter-spacing:-.02em">Три позиции на портале</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:20px">
+<sc-for list="{{ slots }}" as="s" hint-placeholder-count="3">
+<div class="card" style="padding:28px;background:#f6f7f4">
+<div class="card" style="padding:14px;display:grid;gap:7px" aria-hidden="true"><sc-for list="{{ s.blocks }}" as="b" hint-placeholder-count="5"><div style="{{b}}"></div></sc-for></div>
+<div class="mono" style="font-size:12px;color:#5d645e;margin-top:20px">{{s.id}}</div>
+<h3 style="font-size:23px;margin:8px 0 8px;font-weight:800">{{s.t}}</h3>
+<p style="margin:0;font-size:15px;line-height:1.55;color:#3d443e">{{s.d}}</p>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap" style="padding-top:96px">
+<div style="display:flex;flex-wrap:wrap;gap:40px">
+<div style="flex:1 1 360px"><div class="mono" style="font-size:13px;color:#0d8a52">02 / АУДИТОРИЯ</div><h2 style="font-size:44px;margin:12px 0 0;font-weight:800;letter-spacing:-.02em;line-height:1.08">Заказчики РК и поставщики Евразии и Европы</h2><p style="font-size:16px;line-height:1.6;color:#3d443e;margin:16px 0 0">Тысячи предпринимателей, руководителей и лиц, принимающих решения.</p></div>
+<div class="card" style="flex:2 1 560px;padding:24px">
+<sc-for list="{{ geo }}" as="g" hint-placeholder-count="9">
+<div style="display:flex;align-items:center;gap:16px;padding:7px 0"><span style="flex:0 0 140px;font-size:15px">{{g.c}}</span><span style="flex:1;height:10px;background:#eef1ea;border-radius:5px;overflow:hidden"><span style="display:block;height:100%;width:{{g.w}}%;background:#1fbf75"></span></span></div>
+</sc-for>
+<div class="mono" style="font-size:11px;color:#5d645e;margin-top:10px">Ширина полос — условная, для демонстрации</div>
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap" style="padding-top:96px;padding-bottom:96px">
+<div class="mono" style="font-size:13px;color:#0d8a52">03 / ПРЕИМУЩЕСТВА</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:1px;background:#e1e4dd;border:1px solid #e1e4dd;border-radius:16px;overflow:hidden;margin-top:20px">
+<div style="background:#fff;padding:28px"><div style="font-weight:700;font-size:19px">Высокий трафик</div><div style="font-size:15px;color:#3d443e;margin-top:6px">Объявления увидят тысячи потенциальных клиентов.</div></div>
+<div style="background:#fff;padding:28px"><div style="font-weight:700;font-size:19px">Точная целевая аудитория</div><div style="font-size:15px;color:#3d443e;margin-top:6px">Бизнес-сегмент с высокой покупательской способностью.</div></div>
+<div style="background:#fff;padding:28px"><div style="font-weight:700;font-size:19px">Гибкие условия</div><div style="font-size:15px;color:#3d443e;margin-top:6px">Выбор формата и сроков размещения.</div></div>
+</div>
+</div>
+</section>
+
+<section id="contacts" style="background:#d4f5e3">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:40px;padding-top:64px;padding-bottom:64px;align-items:center">
+<h2 style="font-size:44px;font-weight:800;margin:0;letter-spacing:-.02em;flex:2 1 480px;line-height:1.1">Обсудим условия и подготовим предложение</h2>
+<div style="flex:1 1 300px;display:grid;gap:6px;font-size:17px;font-weight:600"><a href="mailto:consulting@mitwork.kz">consulting@mitwork.kz</a><span>+7 701 081 37 87</span><span>+7 708 425 39 49</span><span>+7 701 034 77 14</span></div>
+</div>
+</section>
+<footer>
+<div class="wrap mono" style="display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;padding-top:28px;padding-bottom:28px;font-size:12px;color:#5d645e">
+<span>© ТОО «MITWORK», 2015–2026</span><span>ЕЭП · E-DOC · GetContract</span><span>LinkedIn · Instagram · Threads · Facebook</span>
+</div>
+</footer></div></script>
+<script type="text/x-dc" id="dc-logic">class Component extends DCLogic {
+  renderVals() {
+    const wave = (seed) => Array.from({ length: 20 }, (_, i) => 30 + Math.round(60 * Math.abs(Math.sin(seed + i * 0.6))));
+    const line = 'height:8px;background:#e7eae3;border-radius:3px';
+    const short = 'height:8px;background:#e7eae3;border-radius:3px;width:55%';
+    const filt = 'height:28px;border:1.5px dashed #b9c0b5;border-radius:6px';
+    const big = 'height:70px;background:#1fbf75;border-radius:6px';
+    const ban = 'height:38px;background:#1fbf75;border-radius:6px';
+    return {
+      metrics: [
+        { src: 'ЕЭП · В МЕСЯЦ', v: '50 000', k: 'уникальных посетителей', bars: wave(1) },
+        { src: 'ЕЭП · В ДЕНЬ', v: '200', k: 'новых тендеров', bars: wave(2) },
+        { src: 'ЕЭП · СЕССИЯ', v: '20 мин', k: 'среднее время на сайте', bars: wave(3) }
+      ],
+      slots: [
+        { id: 'SLOT-01 · /', t: 'Главная страница', d: 'Максимальный охват — баннер виден сразу при входе.', blocks: [short, big, line, short] },
+        { id: 'SLOT-02 · /buys', t: 'Посреди списка тендеров', d: 'Попадает в поле зрения при прокрутке закупок.', blocks: [line, line, ban, line, line] },
+        { id: 'SLOT-03 · /buys', t: 'Под фильтром объявлений', d: 'Первое, что видит закупщик после настройки поиска.', blocks: [filt, ban, line, short] }
+      ],
+      geo: [
+        { c: 'Казахстан', w: 100 }, { c: 'Россия', w: 46 }, { c: 'Китай', w: 30 }, { c: 'Беларусь', w: 22 }, { c: 'Кыргызстан', w: 20 },
+        { c: 'Индия', w: 14 }, { c: 'Франция', w: 10 }, { c: 'Венгрия', w: 8 }, { c: 'Румыния и др.', w: 8 }
+      ]
+    };
+  }
+}
+</script>
+<script src="../../../assets/dc-runtime.js"></script>
+</body>
+</html>

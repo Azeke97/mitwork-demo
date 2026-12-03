@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C · Протокол — MITWORK</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,800&amp;family=Manrope:wght@400;600;700&amp;family=PT+Mono&amp;display=swap">
+<style>
+body{margin:0;background:#f3f1ea}
+a{color:#00705f}a:hover{color:#004c40}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.serif{font-family:Literata,Georgia,serif}
+.mono{font-family:'PT Mono',ui-monospace,monospace}
+.clause{display:flex;flex-wrap:wrap;gap:24px 40px;padding:36px 0;border-top:1px solid #cfcabb}
+</style>
+<style>#dc-root a{text-decoration:none}.demo-bar{position:fixed;right:16px;bottom:16px;z-index:99;display:flex;gap:8px;font:600 13px system-ui,sans-serif}.demo-bar a{background:#111;color:#fff !important;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.2)}</style>
+</head>
+<body>
+<div id="dc-root"></div>
+<nav class="demo-bar" aria-label="Демо"><a href="../../index.html">← Все дизайны</a></nav>
+<script type="text/x-template" id="dc-tpl"><div style="font-family:Manrope,system-ui,sans-serif;color:#1a1d1c;background:#f3f1ea">
+
+<header style="border-bottom:2px solid #1a1d1c">
+<div class="wrap" style="display:flex;align-items:center;gap:28px;height:68px;flex-wrap:wrap">
+<a href="#" style="display:flex;align-items:center;gap:10px;color:#1a1d1c;font-weight:700;letter-spacing:.06em"><span style="width:28px;height:28px;background:#ffd525;border:2px solid #1a1d1c;box-sizing:border-box"></span>MITWORK</a>
+<nav style="display:flex;gap:22px;font-size:14px;flex:1;flex-wrap:wrap">
+<a href="#" style="color:#1a1d1c;font-weight:700">Продукты</a><a href="#" style="color:#4d524f">Услуги</a><a href="#" style="color:#4d524f">Новости</a><a href="#" style="color:#4d524f">Клиенты</a><a href="#" style="color:#4d524f">Контакты</a><a href="advertisement/" style="color:#4d524f">Реклама</a>
+</nav>
+<a href="#" style="background:#1a1d1c;color:#f3f1ea;padding:12px 18px;font-size:14px;font-weight:600">Войти в ЕЭП</a>
+</div>
+</header>
+
+<section>
+<div class="wrap" style="padding-top:56px">
+<div class="mono" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:#4d524f"><span>ЕЭП / ПРОТОКОЛ ДЛЯ ПОСТАВЩИКОВ И ЗАКАЗЧИКОВ</span><span>РЕДАКЦИЯ 2026 · РУС / ҚАЗ</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:40px;align-items:flex-end;margin-top:40px">
+<h1 class="serif" style="flex:999 1 620px;margin:0;font-size:92px;line-height:1;font-weight:800;letter-spacing:-.02em;text-wrap:balance">Закупка — это договорённость. Мы её <em style="font-weight:400;color:#00705f">протоколируем.</em></h1>
+<svg width="220" height="220" viewBox="0 0 220 220" role="img" aria-label="Печать: официальный оператор закупок квазигосударственного сектора" style="flex:0 0 auto;transform:rotate(-12deg)">
+<defs><path id="ring" d="M110,110 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"></path></defs>
+<circle cx="110" cy="110" r="104" fill="none" stroke="#00705f" stroke-width="3"></circle>
+<circle cx="110" cy="110" r="64" fill="none" stroke="#00705f" stroke-width="1.5"></circle>
+<text fill="#00705f" font-family="PT Mono, monospace" font-size="13" letter-spacing="2"><textPath href="#ring">ОФИЦИАЛЬНЫЙ ОПЕРАТОР · ЗАКУПКИ КВАЗИГОССЕКТОРА · </textPath></text>
+<text x="110" y="106" text-anchor="middle" fill="#00705f" font-family="Literata, serif" font-weight="800" font-size="34">ЕЭП</text>
+<text x="110" y="130" text-anchor="middle" fill="#00705f" font-family="PT Mono, monospace" font-size="11">MITWORK</text>
+</svg>
+</div>
+<p style="font-size:21px;line-height:1.55;max-width:720px;margin:36px 0 0;color:#333">Евразийский электронный портал — площадка, где холдинги, нацкомпании и крупный бизнес проводят тендеры, а поставщики их выигрывают. Ниже — что мы гарантируем каждой стороне.</p>
+<div style="display:flex;gap:14px;margin-top:40px;flex-wrap:wrap">
+<a href="#" style="background:#00705f;color:#fff;padding:18px 28px;font-weight:700;font-size:16px">Подписать ЭЦП и стать поставщиком</a>
+<a href="#" style="border:2px solid #1a1d1c;color:#1a1d1c;padding:16px 26px;font-weight:700;font-size:16px">Я заказчик</a>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap" style="padding-top:96px">
+<h2 class="serif" style="font-size:40px;margin:0 0 8px;font-weight:600">Раздел 1. Гарантии</h2>
+<sc-for list="{{ clauses }}" as="c" hint-placeholder-count="5">
+<div class="clause">
+<div class="mono" style="flex:0 0 72px;font-size:15px;color:#00705f;padding-top:6px">{{c.n}}</div>
+<div style="flex:1 1 440px;min-width:0"><h3 class="serif" style="font-size:28px;font-weight:600;margin:0 0 10px;line-height:1.25">{{c.t}}</h3><p style="margin:0;font-size:17px;line-height:1.6;color:#333">{{c.d}}</p></div>
+<div class="mono" style="flex:0 1 260px;font-size:12px;line-height:1.6;color:#5c615e;border-left:1px solid #cfcabb;padding-left:16px">{{c.note}}</div>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section style="background:#1a1d1c;color:#f3f1ea;margin-top:96px">
+<div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));padding-top:64px;padding-bottom:64px;gap:32px">
+<div><div class="serif" style="font-size:72px;font-weight:800;color:#ffd525;line-height:1">600</div><div class="mono" style="font-size:13px;margin-top:12px;color:#c9c6bc">новых объявлений в неделю</div></div>
+<div><div class="serif" style="font-size:72px;font-weight:800;line-height:1">45 000</div><div class="mono" style="font-size:13px;margin-top:12px;color:#c9c6bc">поставщиков</div></div>
+<div><div class="serif" style="font-size:72px;font-weight:800;line-height:1">600+</div><div class="mono" style="font-size:13px;margin-top:12px;color:#c9c6bc">млрд ₸ закупок в год</div></div>
+<div><div class="serif" style="font-size:72px;font-weight:800;line-height:1">≈40</div><div class="mono" style="font-size:13px;margin-top:12px;color:#c9c6bc">вариантов закупок</div></div>
+</div>
+</section>
+
+<section>
+<div class="wrap" style="padding-top:96px">
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap"><h2 class="serif" style="font-size:40px;margin:0;font-weight:600">Приложение 1. Тарифы поставщика</h2><a href="#" class="mono" style="font-size:14px">Полная редакция тарифов →</a></div>
+<div style="overflow-x:auto;margin-top:28px">
+<table style="width:100%;min-width:720px;border-collapse:collapse;font-size:16px">
+<thead><tr class="mono" style="font-size:12px;color:#4d524f;text-align:left"><th style="padding:14px 12px 14px 0;border-bottom:2px solid #1a1d1c;font-weight:400">ТАРИФ</th><th style="padding:14px 12px;border-bottom:2px solid #1a1d1c;font-weight:400">СТОИМОСТЬ</th><th style="padding:14px 12px;border-bottom:2px solid #1a1d1c;font-weight:400">МАКС. СДЕЛКА</th><th style="padding:14px 0 14px 12px;border-bottom:2px solid #1a1d1c;font-weight:400">УСЛОВИЯ</th></tr></thead>
+<tbody>
+<sc-for list="{{ plans }}" as="p" hint-placeholder-count="5">
+<tr style="{{p.row}}"><td class="serif" style="padding:18px 12px 18px 0;border-bottom:1px solid #cfcabb;font-size:20px;font-weight:600">{{p.name}}</td><td style="padding:18px 12px;border-bottom:1px solid #cfcabb;font-weight:700">{{p.price}}</td><td style="padding:18px 12px;border-bottom:1px solid #cfcabb">{{p.max}}</td><td style="padding:18px 0 18px 12px;border-bottom:1px solid #cfcabb;color:#4d524f">{{p.note}}</td></tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:48px;padding-top:96px">
+<div style="flex:1 1 360px"><h2 class="serif" style="font-size:40px;margin:0;font-weight:600">Приложение 2. Аккредитация</h2><p style="font-size:17px;line-height:1.6;color:#333;margin:20px 0 0">Без аккредитации подать заявку нельзя. Для договоров, актов и отчётов о местном содержании она не нужна.</p><a href="#" class="mono" style="display:inline-block;margin-top:24px;font-size:14px">Скачать чек-лист, PDF · 700 КБ →</a></div>
+<div style="flex:1 1 280px;border:2px solid #1a1d1c;padding:28px"><div class="mono" style="font-size:12px;color:#4d524f">ОБЫЧНАЯ</div><div class="serif" style="font-size:44px;font-weight:800;margin:12px 0">5 дней</div><div style="font-size:17px">5 МРП в год</div></div>
+<div style="flex:1 1 280px;border:2px solid #00705f;background:#e3efe9;padding:28px"><div class="mono" style="font-size:12px;color:#00705f">УСКОРЕННАЯ</div><div class="serif" style="font-size:44px;font-weight:800;margin:12px 0">1 день</div><div style="font-size:17px">10 МРП в год</div></div>
+</div>
+</section>
+
+<section>
+<div class="wrap" style="padding-top:96px;padding-bottom:96px">
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap"><h2 class="serif" style="font-size:40px;margin:0;font-weight:600">Журнал изменений</h2><a href="#" class="mono" style="font-size:14px">Все новости →</a></div>
+<div style="margin-top:24px">
+<sc-for list="{{ news }}" as="n" hint-placeholder-count="4">
+<a href="#" style="display:flex;flex-wrap:wrap;gap:12px 40px;padding:22px 0;border-top:1px solid #cfcabb;color:#1a1d1c">
+<span class="mono" style="flex:0 0 140px;font-size:14px;color:#4d524f">[ДД.ММ.ГГГГ]</span>
+<span class="mono" style="flex:0 0 160px;font-size:12px;color:#00705f;padding-top:2px">{{n}}</span>
+<span class="serif" style="flex:1 1 400px;font-size:22px;font-weight:600">[Заголовок новости из CMS]</span>
+</a>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section style="border-top:2px solid #1a1d1c">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:40px;align-items:flex-end;justify-content:space-between;padding-top:72px;padding-bottom:72px">
+<div style="flex:1 1 520px"><h2 class="serif" style="font-size:56px;margin:0;font-weight:800;line-height:1.05">Стороны готовы к подписанию?</h2><p style="font-size:18px;color:#333;margin:16px 0 0">Для регистрации понадобится электронная цифровая подпись.</p></div>
+<div style="flex:0 1 420px;min-width:0">
+<div style="border-bottom:2px solid #1a1d1c;height:56px;display:flex;align-items:flex-end;padding-bottom:6px"><a href="#" style="background:#00705f;color:#fff;padding:16px 24px;font-weight:700">Подписать ЭЦП →</a></div>
+<div class="mono" style="font-size:12px;color:#4d524f;margin-top:8px">подпись поставщика / заказчика</div>
+</div>
+</div>
+</section>
+
+<footer style="background:#1a1d1c;color:#c9c6bc">
+<div class="wrap mono" style="display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;padding-top:32px;padding-bottom:32px;font-size:13px">
+<span>© ТОО «MITWORK», 2015–2026</span><span>support@mitwork.kz · info@mitwork.kz</span><span>стр. 1 из 1</span>
+</div>
+</footer>
+</div></script>
+<script type="text/x-dc" id="dc-logic">
+class Component extends DCLogic {
+  renderVals() {
+    const row = '';
+    const hot = 'background:#fff6c9';
+    return {
+      clauses: [
+        { n: '§ 1.1', t: 'Цена поставщика закрыта до вскрытия', d: 'Ценовые предложения зашифрованы: ни оператор, ни другие поставщики их не увидят раньше срока.', note: 'Гарантия честности и прозрачности за счёт шифрования.' },
+        { n: '§ 1.2', t: 'К закупкам допускаются только проверенные', d: 'Все поставщики ежегодно проходят аккредитацию и автоматическую проверку по реестрам недобросовестных участников.', note: 'Реестр банкротов, лжепредприятий, РНУ и др.' },
+        { n: '§ 1.3', t: 'Демпинг не пропускается', d: 'Система распознаёт демпинг цен и отсекает заявки нечестных участников.', note: 'Исключает человеческие ошибки.' },
+        { n: '§ 1.4', t: 'После итогов — документы открыты', d: 'В закупках квазигоссектора участники видят документы друг друга после подведения итогов.', note: 'Правила закупок квазигосударственного сектора.' },
+        { n: '§ 1.5', t: 'Система не падает', d: 'Единственный коммерческий портал закупок, аттестованный по требованиям информационной безопасности РК. Серверных сбоев за время работы не было.', note: 'Нерезиденты РК участвуют наравне с резидентами.' }
+      ],
+      plans: [
+        { name: 'Бесплатный', price: '0 ₸', max: '1 000 000 ₸', note: 'Все виды закупок · от 6 месяцев', row },
+        { name: '1 МРП', price: '1 МРП / мес.', max: '2 000 000 ₸', note: 'Все виды закупок · от 6 месяцев', row },
+        { name: '3 МРП', price: '3 МРП / мес.', max: '20 000 000 ₸', note: 'Все виды закупок · от 6 месяцев', row },
+        { name: '5 МРП · популярный', price: '5 МРП / мес.', max: 'Без ограничений', note: 'Все виды закупок · от 6 месяцев', row: hot },
+        { name: 'Один источник', price: '5 МРП разово', max: 'Без ограничений', note: 'Один лот по приглашению в течение месяца', row }
+      ],
+      news: ['ПОСТАВЩИКАМ', 'ЗАКАЗЧИКАМ', 'ОБНОВЛЕНИЕ', 'ПРАВИЛА']
+    };
+  }
+}
+</script>
+<script src="../../assets/dc-runtime.js"></script>
+</body>
+</html>

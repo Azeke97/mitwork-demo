@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>D2 · Пульс систем — MITWORK</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0;background:#f6f7f4}
+a{color:#111613}a:hover{color:#0d8a52}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.mono{font-family:'IBM Plex Mono',ui-monospace,monospace}
+.card{background:#fff;border:1px solid #e1e4dd;border-radius:16px}
+.live{display:inline-flex;align-items:center;gap:8px;font-family:'IBM Plex Mono',monospace;font-size:12px;color:#0d8a52}
+.live:before{content:'';width:8px;height:8px;border-radius:50%;background:#1fbf75;box-shadow:0 0 0 4px #d4f5e3}
+</style>
+<style>#dc-root a{text-decoration:none}.demo-bar{position:fixed;right:16px;bottom:16px;z-index:99;display:flex;gap:8px;font:600 13px system-ui,sans-serif}.demo-bar a{background:#111;color:#fff !important;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.2)}</style>
+</head>
+<body>
+<div id="dc-root"></div>
+<nav class="demo-bar" aria-label="Демо"><a href="../../index.html">← Все дизайны</a></nav>
+<script type="text/x-template" id="dc-tpl"><div style="font-family:'Golos Text',system-ui,sans-serif;color:#111613;background:#f6f7f4">
+
+<header style="border-bottom:1px solid #e1e4dd;background:#f6f7f4">
+<div class="wrap" style="display:flex;align-items:center;gap:28px;height:68px;flex-wrap:wrap">
+<a href="#" style="display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.04em"><span style="width:28px;height:28px;border-radius:8px;background:#ffd525;display:flex;align-items:center;justify-content:center;font-size:11px">MW</span>MITWORK</a>
+<nav style="display:flex;gap:24px;font-size:15px;font-weight:500;flex:1;flex-wrap:wrap">
+<a href="#">Порталы</a><a href="#">Услуги</a><a href="#">Безопасность</a><a href="#">Проекты</a><a href="#">Новости</a><a href="#">Контакты</a><a href="advertisement/">Реклама</a>
+</nav>
+<a href="#" class="mono" style="font-size:13px;color:#5d645e">RU · KZ</a>
+<a href="#" style="background:#111613;color:#fff;padding:11px 18px;border-radius:10px;font-weight:600;font-size:14px">Обсудить проект</a>
+</div>
+</header>
+
+<section>
+<div class="wrap" style="padding-top:72px;padding-bottom:72px">
+<div style="display:flex;flex-wrap:wrap;gap:48px;align-items:flex-end">
+<div style="flex:2 1 560px;min-width:0">
+<span class="live">Все системы работают · обновлено 11:58</span>
+<h1 style="font-size:76px;line-height:1.02;margin:22px 0 0;font-weight:800;letter-spacing:-.035em">Системы, на которых<br>бизнес Казахстана<br>работает <span style="color:#0d8a52">прямо сейчас</span></h1>
+</div>
+<div style="flex:1 1 340px;min-width:0">
+<p style="font-size:18px;line-height:1.6;margin:0;color:#3d443e">MITWORK разрабатывает и сопровождает порталы закупок и документооборота. Мы отвечаем не только за код, но и за то, чтобы всё работало каждый день.</p>
+<div style="display:flex;gap:12px;margin-top:24px;flex-wrap:wrap">
+<a href="#" style="background:#1fbf75;color:#0b2a1b;padding:15px 24px;border-radius:10px;font-weight:700">Обсудить проект</a>
+<a href="#" style="border:1px solid #c9cec6;padding:14px 22px;border-radius:10px;font-weight:600">Наши порталы</a>
+</div>
+</div>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:16px;margin-top:56px">
+<sc-for list="{{ metrics }}" as="m" hint-placeholder-count="4">
+<div class="card" style="padding:22px 24px">
+<div style="display:flex;justify-content:space-between;align-items:center"><span class="mono" style="font-size:12px;color:#5d645e">{{m.src}}</span><span class="mono" style="font-size:12px;color:#0d8a52">{{m.delta}}</span></div>
+<div style="font-size:44px;font-weight:800;letter-spacing:-.02em;margin-top:14px">{{m.v}}</div>
+<div style="font-size:14px;color:#3d443e;margin-top:4px">{{m.k}}</div>
+<div style="display:flex;align-items:flex-end;gap:3px;height:36px;margin-top:16px" aria-hidden="true">
+<sc-for list="{{ m.bars }}" as="b" hint-placeholder-count="20"><span style="flex:1;background:#cfeedd;border-radius:2px;height:{{b}}%"></span></sc-for>
+</div>
+</div>
+</sc-for>
+</div>
+
+<div class="card" style="padding:22px 24px;margin-top:16px">
+<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center"><span style="font-weight:700">Доступность порталов за 90 дней</span><span class="mono" style="font-size:13px">99,98 %</span></div>
+<div style="display:flex;gap:2px;height:28px;margin-top:14px" aria-hidden="true">
+<sc-for list="{{ uptime }}" as="u" hint-placeholder-count="90"><span style="flex:1;border-radius:2px;background:{{u}}"></span></sc-for>
+</div>
+<div class="mono" style="display:flex;justify-content:space-between;font-size:11px;color:#5d645e;margin-top:8px"><span>90 дней назад</span><span>сегодня</span></div>
+</div>
+</div>
+</section>
+
+<section style="background:#fff;border-top:1px solid #e1e4dd;border-bottom:1px solid #e1e4dd">
+<div class="wrap" style="padding-top:96px;padding-bottom:96px">
+<div class="mono" style="font-size:13px;color:#0d8a52">01 / ПОРТАЛЫ</div>
+<h2 style="font-size:48px;margin:12px 0 40px;font-weight:800;letter-spacing:-.02em">Три продукта — одна инфраструктура</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:20px">
+<sc-for list="{{ portals }}" as="p" hint-placeholder-count="3">
+<div class="card" style="padding:28px;background:#f6f7f4">
+<div style="display:flex;justify-content:space-between;align-items:center"><h3 style="font-size:28px;margin:0;font-weight:800">{{p.name}}</h3><span class="live">работает</span></div>
+<p style="margin:10px 0 18px;font-size:15px;line-height:1.55;color:#3d443e">{{p.d}}</p>
+<div class="card" style="padding:14px 16px">
+<sc-for list="{{ p.rows }}" as="r" hint-placeholder-count="3">
+<div class="mono" style="display:flex;justify-content:space-between;gap:12px;font-size:12px;padding:7px 0;border-bottom:1px dashed #e1e4dd"><span style="color:#3d443e">{{r.a}}</span><span style="font-weight:500">{{r.b}}</span></div>
+</sc-for>
+</div>
+<a href="#" style="display:inline-block;margin-top:18px;font-weight:700">Открыть {{p.name}} ↗</a>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap" style="padding-top:96px">
+<div class="mono" style="font-size:13px;color:#0d8a52">02 / УСЛУГИ</div>
+<h2 style="font-size:48px;margin:12px 0 40px;font-weight:800;letter-spacing:-.02em">Делаем полный цикл</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:20px">
+<sc-for list="{{ services }}" as="s" hint-placeholder-count="4">
+<div class="card" style="padding:26px">
+<div class="mono" style="font-size:12px;color:#5d645e">{{s.n}}</div>
+<h3 style="font-size:21px;margin:14px 0 8px;font-weight:700">{{s.t}}</h3>
+<p style="margin:0;font-size:15px;line-height:1.55;color:#3d443e">{{s.d}}</p>
+<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:16px">
+<sc-for list="{{ s.tags }}" as="t" hint-placeholder-count="3"><span class="mono" style="font-size:11px;background:#eef1ea;border-radius:6px;padding:4px 8px">{{t}}</span></sc-for>
+</div>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap" style="padding-top:96px">
+<div style="display:flex;flex-wrap:wrap;gap:40px">
+<div style="flex:1 1 360px"><div class="mono" style="font-size:13px;color:#0d8a52">03 / БЕЗОПАСНОСТЬ</div><h2 style="font-size:48px;margin:12px 0 0;font-weight:800;letter-spacing:-.02em;line-height:1.08">Требования госсектора — по умолчанию</h2></div>
+<div style="flex:2 1 560px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:1px;background:#e1e4dd;border:1px solid #e1e4dd;border-radius:16px;overflow:hidden">
+<sc-for list="{{ sec }}" as="s" hint-placeholder-count="4">
+<div style="background:#fff;padding:24px"><div style="font-weight:700;font-size:17px">{{s.t}}</div><div style="font-size:14px;color:#3d443e;margin-top:6px;line-height:1.5">{{s.d}}</div></div>
+</sc-for>
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap" style="padding-top:96px">
+<div class="mono" style="font-size:13px;color:#0d8a52">04 / ПРОЕКТЫ</div>
+<h2 style="font-size:48px;margin:12px 0 32px;font-weight:800;letter-spacing:-.02em">История релизов</h2>
+<sc-for list="{{ projects }}" as="p" hint-placeholder-count="4">
+<div style="display:flex;flex-wrap:wrap;gap:16px 32px;padding:22px 0;border-top:1px solid #e1e4dd;align-items:baseline">
+<span class="mono" style="flex:0 0 90px;font-size:14px;color:#5d645e">v{{p.y}}</span>
+<span style="flex:1 1 360px;font-size:21px;font-weight:700">{{p.t}}</span>
+<span style="flex:1 1 300px;font-size:15px;color:#3d443e">{{p.d}}</span>
+<span class="mono" style="font-size:12px;background:#d4f5e3;color:#0b5a37;border-radius:6px;padding:4px 10px">{{p.s}}</span>
+</div>
+</sc-for>
+<div style="display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:40px;font-weight:700;color:#5d645e;font-size:16px"><span style="color:#111613">Клиенты:</span><span>Байтерек</span><span>Отбасы банк</span><span>Nazarbayev University</span><span>Атамекен</span><span>KASE</span><span>Банк развития Казахстана</span><span>БРК-Лизинг</span><span>Qarmet</span></div>
+</div>
+</section>
+
+<section>
+<div class="wrap" style="padding-top:96px;padding-bottom:96px">
+<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:28px"><div><div class="mono" style="font-size:13px;color:#0d8a52">05 / НОВОСТИ</div><h2 style="font-size:48px;margin:12px 0 0;font-weight:800;letter-spacing:-.02em">Что нового</h2></div><a href="#" style="font-weight:700">Все новости →</a></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:16px">
+<sc-for list="{{ news }}" as="n" hint-placeholder-count="4">
+<a href="#" class="card" style="display:block;padding:22px">
+<div class="mono" style="font-size:12px;color:#5d645e">{{n.d}} · {{n.tag}}</div>
+<div style="font-size:19px;font-weight:700;line-height:1.35;margin-top:12px">{{n.t}}</div>
+</a>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section style="background:#d4f5e3">
+<div class="wrap" style="display:flex;flex-wrap:wrap;gap:40px;padding-top:64px;padding-bottom:64px;align-items:center">
+<h2 style="font-size:44px;font-weight:800;margin:0;letter-spacing:-.02em;flex:2 1 480px;line-height:1.1">Нужна система, которая не падает? Давайте обсудим.</h2>
+<div style="flex:1 1 300px;display:grid;gap:8px;font-size:17px;font-weight:600">
+<a href="#">info@mitwork.kz</a><a href="#">+7 701 034-77-14</a><a href="#" class="mono" style="font-size:14px">support@mitwork.kz — техподдержка</a>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="wrap mono" style="display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;padding-top:28px;padding-bottom:28px;font-size:12px;color:#5d645e">
+<span>© ТОО «MITWORK», 2015–2026</span><span>ЕЭП · E-DOC · GetContract</span><span>LinkedIn · Instagram · Threads · Facebook</span>
+</div>
+</footer>
+</div></script>
+<script type="text/x-dc" id="dc-logic">
+class Component extends DCLogic {
+  renderVals() {
+    const wave = (seed) => Array.from({ length: 20 }, (_, i) => 30 + Math.round(60 * Math.abs(Math.sin(seed + i * 0.6))));
+    const uptime = Array.from({ length: 90 }, (_, i) => (i === 23 || i === 61) ? '#ffd525' : '#1fbf75');
+    return {
+      metrics: [
+        { src: 'ЕЭП · СЕГОДНЯ', delta: '+12%', v: '142', k: 'закупки опубликованы', bars: wave(1) },
+        { src: 'E-DOC · СЕГОДНЯ', delta: '+8%', v: '3 418', k: 'документов подписано', bars: wave(2) },
+        { src: 'GETCONTRACT · СЕГОДНЯ', delta: '+21%', v: '611', k: 'коммерческих предложений', bars: wave(3) },
+        { src: 'ТЕХПОДДЕРЖКА', delta: 'норма', v: '38 мин', k: 'среднее время ответа', bars: wave(4) }
+      ],
+      uptime,
+      portals: [
+        { name: 'ЕЭП', d: 'Евразийский электронный портал: онлайн-закупки холдингов, нацкомпаний и бизнеса.', rows: [{ a: 'вариантов закупок', b: '≈ 40' }, { a: 'новых закупок в неделю', b: '≈ 700' }, { a: 'статус', b: 'оператор квазигоссектора' }] },
+        { name: 'E-DOC', d: 'Подписание и отправка документов с юридической силой.', rows: [{ a: 'интеграции', b: '1С · ЕЭП' }, { a: 'процессы', b: 'конструктор' }, { a: 'подпись', b: 'ЭЦП НУЦ РК' }] },
+        { name: 'GetContract', d: 'Подбор поставщиков и сбор коммерческих предложений.', rows: [{ a: 'наименований ЕНС ТРУ', b: '≈ 50 000' }, { a: 'поиск', b: 'по критериям' }, { a: 'КП', b: 'онлайн' }] }
+      ],
+      services: [
+        { n: '01', t: 'Внедрение электронных систем', d: 'Облачные решения, настройка, миграция данных, обучение.', tags: ['SaaS', 'миграция', 'обучение'] },
+        { n: '02', t: 'Обучение закупкам на ЕЭП', d: 'Курсы для заказчиков и поставщиков с практикой.', tags: ['очно', 'онлайн', 'сертификат'] },
+        { n: '03', t: 'Управление ИТ-проектами', d: 'Требования, сроки, подрядчики, ввод в эксплуатацию.', tags: ['ТЗ', 'Scrum', 'ПЭ'] },
+        { n: '04', t: 'Разработка ПО на заказ', d: 'Порталы, интеграции и сервисы под ИБ госсектора.', tags: ['Go', 'Vue', 'Laravel'] }
+      ],
+      sec: [
+        { t: 'Аттестация по ИБ РК', d: 'Портал ЕЭП аттестован на соответствие требованиям информационной безопасности.' },
+        { t: 'ЭЦП НУЦ РК', d: 'Вход и подписание документов по государственным ключам.' },
+        { t: 'Данные в Казахстане', d: 'Серверы и резервные копии размещены на территории РК.' },
+        { t: 'Регламент поддержки', d: 'SLA с фиксированным временем реакции на обращения.' }
+      ],
+      projects: [
+        { y: '2020', t: 'Портал закупок Национального банка', d: 'Запуск с нуля: правила, роли, отчётность', s: '60 дней' },
+        { y: '2022', t: 'Портал закупок холдинга «КазАгро»', d: 'Единая площадка для дочерних организаций', s: '4 месяца' },
+        { y: '2024', t: 'Портал закупок АО «Qarmet»', d: 'Интеграция с корпоративной системой', s: '5 месяцев' },
+        { y: '2026', t: 'Портал закупок энергохолдинга', d: '12 дочерних компаний, обмен с 1С', s: '75 дней' }
+      ],
+      news: [
+        { d: '28.11.2026', tag: 'компания', t: 'MITWORK — партнёр форума Digital Bridge 2026' },
+        { d: '19.11.2026', tag: 'e-doc', t: 'Конструктор маршрутов согласования в E-DOC' },
+        { d: '05.11.2026', tag: 'проекты', t: 'Портал закупок энергохолдинга — за 75 дней' },
+        { d: '22.10.2026', tag: 'инфраструктура', t: 'Перевели порталы на новый дата-центр в Астане' }
+      ]
+    };
+  }
+}
+</script>
+<script src="../../assets/dc-runtime.js"></script>
+</body>
+</html>
